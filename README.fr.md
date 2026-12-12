@@ -19,4 +19,4 @@
 
 Chaque fiche indique son statut botanique. Exposition, sol et rusticité ne sont pas encore renseignés : à vérifier selon le site.
 
-Ce dépôt est un index : **aucun fichier 3D**. Les modèles restent sur plantmorph.com, régis par [leurs conditions](https://plantmorph.com/conditions-beta) : pas de redistribution des fichiers, pas d’entraînement d’IA, crédit « Plantes 3D : PlantMorph » quand l’œuvre a des crédits.
+Ce dépôt est un index : **aucun fichier 3D**. Les modèles restent sur plantmorph.com, régis par [leurs conditions](https://plantmorph.com/conditions-beta). Le modèle Éco gratuit est sous **CC BY 4.0** (ou licence PlantMorph, au choix) : utilisez-le, modifiez-le, partagez-le, vendez-le, avec le crédit fourni dans `catalog.json`. Seule vraie limite : ne pas s’en servir pour construire ou entraîner un générateur commercial de modèles 3D.

@@ -1,6 +1,6 @@
 # PlantMorph: free 3D plants at real scale
 
-**194 real plant species for landscape design**, modelled in 3D at their real size, with their botanical names. The Éco model of every plant is free, personal and commercial use, no account.
+**194 real plant species for landscape design**, modelled in 3D at their real size, with their botanical names. The Éco model of every plant is free, no account, under **CC BY 4.0**: use it, change it, share it, sell it, with a credit.
 
 [Browse on plantmorph.com](https://plantmorph.com/bibliotheque?src=github) · [By type](#browse-by-type) · [Packs](species/packs.md) · [catalog.json](catalog.json) · [Français](README.fr.md)
 
@@ -19,7 +19,7 @@ Each plant is generated from its own botanical sheet: habit, leaves, flowers, fr
 
 - **Real scale**: metres, y up, origin at the collar (the base of the plant). Never rescale a plant to fit; pick another stage instead.
 - **Real names**: taxon, cultivar and family. No “tree_01”.
-- **Free Éco model** of every plant, at the stage and season of its sheet (when it is in flower). Other ages, seasons, habits and qualities are part of PlantMorph Pro.
+- **Free Éco model** of every plant, at the stage and season of its sheet (when it is in flower), under CC BY 4.0. Other ages, seasons, habits and qualities are part of PlantMorph Pro.
 
 ## Get a plant
 
@@ -65,4 +65,11 @@ An index: names, sizes, links and small thumbnails. **There are no 3D files here
 
 ## Licence
 
-This index may be copied, linked to and built on freely ([LICENSE.md](LICENSE.md)). The 3D models it links to are covered by [their own terms](https://plantmorph.com/conditions-beta): use them in personal and commercial projects, change them as you like, credit “3D plants: PlantMorph” where your work has credits. Do not redistribute the model files themselves, and do not use them to train AI. The PlantMorph name and logo are not licensed here.
+Two licences, as on the best open 3D libraries. The **free Éco model** of each plant is yours under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) or under the PlantMorph licence, whichever suits you:
+
+- **CC BY 4.0**: use, share, modify, re-upload and sell it, commercially too, in a pack or your own product’s library, as long as you credit PlantMorph and say if you changed it. Every entry of `catalog.json` carries its ready-made `credit` line, for example: *Acer palmatum by PlantMorph (https://plantmorph.com/plantes/acer-palmatum), CC BY 4.0*.
+- **The PlantMorph licence**: no credit at all, but no redistributing the file itself.
+
+The Pro qualities (2D plan, low poly, Standard, Détail, other seasons, ages and habits), the generation parameters, renders and texts are under the PlantMorph licence only. The one thing it forbids beyond redistribution: **using PlantMorph to build or train a commercial 3D asset generator**. Studying the models, experimenting and research stay allowed. Full terms: https://plantmorph.com/conditions-beta.
+
+This index itself may be copied, linked to and built on freely ([LICENSE.md](LICENSE.md)). The PlantMorph name and logo are not licensed here.

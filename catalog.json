@@ -1,6 +1,12 @@
 {
  "site": "https://plantmorph.com",
  "licence": "https://plantmorph.com/conditions-beta",
+ "licences": {
+  "eco": "CC BY 4.0 or the PlantMorph licence, your choice",
+  "eco_spdx": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+  "pro": "PlantMorph licence",
+  "forbidden": "Under the PlantMorph licence: redistributing the files themselves, and building or training a commercial 3D asset generator."
+ },
  "generated": "2026-12-12",
  "count": 194,
  "groups": {
@@ -197,7 +203,9 @@
    ],
    "season": "autumn",
    "page": "https://plantmorph.com/studio?species=acer_palmatum&season=autumn&src=github",
-   "thumbnail": "thumbs/acer_palmatum.png"
+   "thumbnail": "thumbs/acer_palmatum.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Acer palmatum by PlantMorph (https://plantmorph.com/plantes/acer-palmatum), CC BY 4.0"
   },
   {
    "id": "achillea_millefolium",
@@ -243,7 +251,9 @@
    ],
    "season": "summer",
    "page": "https://plantmorph.com/studio?species=achillea_millefolium&season=summer&src=github",
-   "thumbnail": "thumbs/achillea_millefolium.png"
+   "thumbnail": "thumbs/achillea_millefolium.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Achillea millefolium by PlantMorph (https://plantmorph.com/plantes/achillea-millefolium), CC BY 4.0"
   },
   {
    "id": "actaea_simplex",
@@ -284,7 +294,9 @@
    ],
    "season": "summer",
    "page": "https://plantmorph.com/studio?species=actaea_simplex&season=summer&src=github",
-   "thumbnail": "thumbs/actaea_simplex.png"
+   "thumbnail": "thumbs/actaea_simplex.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Actaea simplex by PlantMorph (https://plantmorph.com/plantes/actaea-simplex), CC BY 4.0"
   },
   {
    "id": "agastache_foeniculum",
@@ -324,7 +336,9 @@
    "packs": [],
    "season": "summer",
    "page": "https://plantmorph.com/studio?species=agastache_foeniculum&season=summer&src=github",
-   "thumbnail": "thumbs/agastache_foeniculum.png"
+   "thumbnail": "thumbs/agastache_foeniculum.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Agastache foeniculum by PlantMorph (https://plantmorph.com/plantes/agastache-foeniculum), CC BY 4.0"
   },
   {
    "id": "allium_hollandicum_purple_sensation",
@@ -368,7 +382,9 @@
    ],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=allium_hollandicum_purple_sensation&season=spring&src=github",
-   "thumbnail": "thumbs/allium_hollandicum_purple_sensation.png"
+   "thumbnail": "thumbs/allium_hollandicum_purple_sensation.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Allium hollandicum 'Purple Sensation' 'Purple Sensation' by PlantMorph (https://plantmorph.com/plantes/allium-hollandicum-purple-sensation), CC BY 4.0"
   },
   {
    "id": "allium_schoenoprasum",
@@ -407,7 +423,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=allium_schoenoprasum&season=spring&src=github",
-   "thumbnail": "thumbs/allium_schoenoprasum.png"
+   "thumbnail": "thumbs/allium_schoenoprasum.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Allium schoenoprasum by PlantMorph (https://plantmorph.com/plantes/allium-schoenoprasum), CC BY 4.0"
   },
   {
    "id": "allium_sphaerocephalon",
@@ -446,7 +464,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=allium_sphaerocephalon&season=spring&src=github",
-   "thumbnail": "thumbs/allium_sphaerocephalon.png"
+   "thumbnail": "thumbs/allium_sphaerocephalon.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Allium sphaerocephalon by PlantMorph (https://plantmorph.com/plantes/allium-sphaerocephalon), CC BY 4.0"
   },
   {
    "id": "amelanchier_lamarckii",
@@ -488,7 +508,9 @@
    ],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=amelanchier_lamarckii&season=spring&src=github",
-   "thumbnail": "thumbs/amelanchier_lamarckii.png"
+   "thumbnail": "thumbs/amelanchier_lamarckii.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Amelanchier lamarckii by PlantMorph (https://plantmorph.com/plantes/amelanchier-lamarckii), CC BY 4.0"
   },
   {
    "id": "anemanthele_lessoniana",
@@ -523,7 +545,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=anemanthele_lessoniana&season=spring&src=github",
-   "thumbnail": "thumbs/anemanthele_lessoniana.png"
+   "thumbnail": "thumbs/anemanthele_lessoniana.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Anemanthele lessoniana by PlantMorph (https://plantmorph.com/plantes/anemanthele-lessoniana), CC BY 4.0"
   },
   {
    "id": "anemone_nemorosa",
@@ -561,7 +585,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=anemone_nemorosa&season=spring&src=github",
-   "thumbnail": "thumbs/anemone_nemorosa.png"
+   "thumbnail": "thumbs/anemone_nemorosa.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Anemone nemorosa by PlantMorph (https://plantmorph.com/plantes/anemone-nemorosa), CC BY 4.0"
   },
   {
    "id": "aquilegia_canadensis",
@@ -600,7 +626,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=aquilegia_canadensis&season=spring&src=github",
-   "thumbnail": "thumbs/aquilegia_canadensis.png"
+   "thumbnail": "thumbs/aquilegia_canadensis.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Aquilegia canadensis by PlantMorph (https://plantmorph.com/plantes/aquilegia-canadensis), CC BY 4.0"
   },
   {
    "id": "aquilegia_vulgaris",
@@ -645,7 +673,9 @@
    ],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=aquilegia_vulgaris&season=spring&src=github",
-   "thumbnail": "thumbs/aquilegia_vulgaris.png"
+   "thumbnail": "thumbs/aquilegia_vulgaris.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Aquilegia vulgaris by PlantMorph (https://plantmorph.com/plantes/aquilegia-vulgaris), CC BY 4.0"
   },
   {
    "id": "armeria_maritima",
@@ -687,7 +717,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=armeria_maritima&season=spring&src=github",
-   "thumbnail": "thumbs/armeria_maritima.png"
+   "thumbnail": "thumbs/armeria_maritima.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Armeria maritima by PlantMorph (https://plantmorph.com/plantes/armeria-maritima), CC BY 4.0"
   },
   {
    "id": "aronia_melanocarpa",
@@ -725,7 +757,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=aronia_melanocarpa&season=spring&src=github",
-   "thumbnail": "thumbs/aronia_melanocarpa.png"
+   "thumbnail": "thumbs/aronia_melanocarpa.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Aronia melanocarpa by PlantMorph (https://plantmorph.com/plantes/aronia-melanocarpa), CC BY 4.0"
   },
   {
    "id": "aruncus_dioicus",
@@ -763,7 +797,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=aruncus_dioicus&season=spring&src=github",
-   "thumbnail": "thumbs/aruncus_dioicus.png"
+   "thumbnail": "thumbs/aruncus_dioicus.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Aruncus dioicus by PlantMorph (https://plantmorph.com/plantes/aruncus-dioicus), CC BY 4.0"
   },
   {
    "id": "asplenium_scolopendrium",
@@ -798,7 +834,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=asplenium_scolopendrium&season=spring&src=github",
-   "thumbnail": "thumbs/asplenium_scolopendrium.png"
+   "thumbnail": "thumbs/asplenium_scolopendrium.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Asplenium scolopendrium by PlantMorph (https://plantmorph.com/plantes/asplenium-scolopendrium), CC BY 4.0"
   },
   {
    "id": "aster_x_frikartii_monch",
@@ -838,7 +876,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=aster_x_frikartii_monch&season=spring&src=github",
-   "thumbnail": "thumbs/aster_x_frikartii_monch.png"
+   "thumbnail": "thumbs/aster_x_frikartii_monch.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Aster × frikartii ‘Mönch’ by PlantMorph (https://plantmorph.com/plantes/aster-x-frikartii-monch), CC BY 4.0"
   },
   {
    "id": "athyrium_filix_femina",
@@ -873,7 +913,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=athyrium_filix_femina&season=spring&src=github",
-   "thumbnail": "thumbs/athyrium_filix_femina.png"
+   "thumbnail": "thumbs/athyrium_filix_femina.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Athyrium filix-femina by PlantMorph (https://plantmorph.com/plantes/athyrium-filix-femina), CC BY 4.0"
   },
   {
    "id": "aucuba_japonica_variegata",
@@ -914,7 +956,9 @@
    ],
    "season": "winter",
    "page": "https://plantmorph.com/studio?species=aucuba_japonica_variegata&season=winter&src=github",
-   "thumbnail": "thumbs/aucuba_japonica_variegata.png"
+   "thumbnail": "thumbs/aucuba_japonica_variegata.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Aucuba japonica ‘Variegata’ by PlantMorph (https://plantmorph.com/plantes/aucuba-japonica-variegata), CC BY 4.0"
   },
   {
    "id": "berberis_thunbergii",
@@ -952,7 +996,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=berberis_thunbergii&season=spring&src=github",
-   "thumbnail": "thumbs/berberis_thunbergii.png"
+   "thumbnail": "thumbs/berberis_thunbergii.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Berberis thunbergii by PlantMorph (https://plantmorph.com/plantes/berberis-thunbergii), CC BY 4.0"
   },
   {
    "id": "betula_pendula",
@@ -992,7 +1038,9 @@
    ],
    "season": "summer",
    "page": "https://plantmorph.com/studio?species=betula_pendula&season=summer&src=github",
-   "thumbnail": "thumbs/betula_pendula.png"
+   "thumbnail": "thumbs/betula_pendula.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Betula pendula by PlantMorph (https://plantmorph.com/plantes/betula-pendula), CC BY 4.0"
   },
   {
    "id": "bistorta_amplexicaulis",
@@ -1032,7 +1080,9 @@
    "packs": [],
    "season": "summer",
    "page": "https://plantmorph.com/studio?species=bistorta_amplexicaulis&season=summer&src=github",
-   "thumbnail": "thumbs/bistorta_amplexicaulis.png"
+   "thumbnail": "thumbs/bistorta_amplexicaulis.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Bistorta amplexicaulis by PlantMorph (https://plantmorph.com/plantes/bistorta-amplexicaulis), CC BY 4.0"
   },
   {
    "id": "bouteloua_gracilis",
@@ -1074,7 +1124,9 @@
    ],
    "season": "summer",
    "page": "https://plantmorph.com/studio?species=bouteloua_gracilis&season=summer&src=github",
-   "thumbnail": "thumbs/bouteloua_gracilis.png"
+   "thumbnail": "thumbs/bouteloua_gracilis.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Bouteloua gracilis by PlantMorph (https://plantmorph.com/plantes/bouteloua-gracilis), CC BY 4.0"
   },
   {
    "id": "briza_media",
@@ -1116,7 +1168,9 @@
    ],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=briza_media&season=spring&src=github",
-   "thumbnail": "thumbs/briza_media.png"
+   "thumbnail": "thumbs/briza_media.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Briza media by PlantMorph (https://plantmorph.com/plantes/briza-media), CC BY 4.0"
   },
   {
    "id": "buddleja_davidii",
@@ -1156,7 +1210,9 @@
    "packs": [],
    "season": "summer",
    "page": "https://plantmorph.com/studio?species=buddleja_davidii&season=summer&src=github",
-   "thumbnail": "thumbs/buddleja_davidii.png"
+   "thumbnail": "thumbs/buddleja_davidii.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Buddleja davidii by PlantMorph (https://plantmorph.com/plantes/buddleja-davidii), CC BY 4.0"
   },
   {
    "id": "calamagrostis_acutiflora",
@@ -1196,7 +1252,9 @@
    ],
    "season": "summer",
    "page": "https://plantmorph.com/studio?species=calamagrostis_acutiflora&season=summer&src=github",
-   "thumbnail": "thumbs/calamagrostis_acutiflora.png"
+   "thumbnail": "thumbs/calamagrostis_acutiflora.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Calamagrostis × acutiflora by PlantMorph (https://plantmorph.com/plantes/calamagrostis-acutiflora), CC BY 4.0"
   },
   {
    "id": "calamagrostis_brachytricha",
@@ -1237,7 +1295,9 @@
    ],
    "season": "summer",
    "page": "https://plantmorph.com/studio?species=calamagrostis_brachytricha&season=summer&src=github",
-   "thumbnail": "thumbs/calamagrostis_brachytricha.png"
+   "thumbnail": "thumbs/calamagrostis_brachytricha.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Calamagrostis brachytricha by PlantMorph (https://plantmorph.com/plantes/calamagrostis-brachytricha), CC BY 4.0"
   },
   {
    "id": "callicarpa_bodinieri",
@@ -1279,7 +1339,9 @@
    ],
    "season": "autumn",
    "page": "https://plantmorph.com/studio?species=callicarpa_bodinieri&season=autumn&src=github",
-   "thumbnail": "thumbs/callicarpa_bodinieri.png"
+   "thumbnail": "thumbs/callicarpa_bodinieri.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Callicarpa bodinieri by PlantMorph (https://plantmorph.com/plantes/callicarpa-bodinieri), CC BY 4.0"
   },
   {
    "id": "camassia_leichtlinii",
@@ -1320,7 +1382,9 @@
    ],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=camassia_leichtlinii&season=spring&src=github",
-   "thumbnail": "thumbs/camassia_leichtlinii.png"
+   "thumbnail": "thumbs/camassia_leichtlinii.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Camassia leichtlinii by PlantMorph (https://plantmorph.com/plantes/camassia-leichtlinii), CC BY 4.0"
   },
   {
    "id": "camellia_japonica",
@@ -1367,7 +1431,9 @@
    ],
    "season": "winter",
    "page": "https://plantmorph.com/studio?species=camellia_japonica&season=winter&src=github",
-   "thumbnail": "thumbs/camellia_japonica.png"
+   "thumbnail": "thumbs/camellia_japonica.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Camellia japonica by PlantMorph (https://plantmorph.com/plantes/camellia-japonica), CC BY 4.0"
   },
   {
    "id": "carex_oshimensis_evergold",
@@ -1406,7 +1472,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=carex_oshimensis_evergold&season=spring&src=github",
-   "thumbnail": "thumbs/carex_oshimensis_evergold.png"
+   "thumbnail": "thumbs/carex_oshimensis_evergold.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Carex oshimensis 'Evergold' by PlantMorph (https://plantmorph.com/plantes/carex-oshimensis-evergold), CC BY 4.0"
   },
   {
    "id": "carex_testacea",
@@ -1444,7 +1512,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=carex_testacea&season=spring&src=github",
-   "thumbnail": "thumbs/carex_testacea.png"
+   "thumbnail": "thumbs/carex_testacea.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Carex testacea by PlantMorph (https://plantmorph.com/plantes/carex-testacea), CC BY 4.0"
   },
   {
    "id": "carpinus_betulus",
@@ -1485,7 +1555,9 @@
    ],
    "season": "summer",
    "page": "https://plantmorph.com/studio?species=carpinus_betulus&season=summer&src=github",
-   "thumbnail": "thumbs/carpinus_betulus.png"
+   "thumbnail": "thumbs/carpinus_betulus.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Carpinus betulus by PlantMorph (https://plantmorph.com/plantes/carpinus-betulus), CC BY 4.0"
   },
   {
    "id": "caryopteris_x_clandonensis",
@@ -1525,7 +1597,9 @@
    "packs": [],
    "season": "summer",
    "page": "https://plantmorph.com/studio?species=caryopteris_x_clandonensis&season=summer&src=github",
-   "thumbnail": "thumbs/caryopteris_x_clandonensis.png"
+   "thumbnail": "thumbs/caryopteris_x_clandonensis.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Caryopteris × clandonensis by PlantMorph (https://plantmorph.com/plantes/caryopteris-x-clandonensis), CC BY 4.0"
   },
   {
    "id": "celtis_australis",
@@ -1564,7 +1638,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=celtis_australis&season=spring&src=github",
-   "thumbnail": "thumbs/celtis_australis.png"
+   "thumbnail": "thumbs/celtis_australis.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Celtis australis by PlantMorph (https://plantmorph.com/plantes/celtis-australis), CC BY 4.0"
   },
   {
    "id": "pennisetum_alopecuroides",
@@ -1610,7 +1686,9 @@
    ],
    "season": "summer",
    "page": "https://plantmorph.com/studio?species=pennisetum_alopecuroides&season=summer&src=github",
-   "thumbnail": "thumbs/pennisetum_alopecuroides.png"
+   "thumbnail": "thumbs/pennisetum_alopecuroides.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Cenchrus alopecuroides by PlantMorph (https://plantmorph.com/plantes/pennisetum-alopecuroides), CC BY 4.0"
   },
   {
    "id": "centaurea_jacea",
@@ -1650,7 +1728,9 @@
    "packs": [],
    "season": "summer",
    "page": "https://plantmorph.com/studio?species=centaurea_jacea&season=summer&src=github",
-   "thumbnail": "thumbs/centaurea_jacea.png"
+   "thumbnail": "thumbs/centaurea_jacea.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Centaurea jacea by PlantMorph (https://plantmorph.com/plantes/centaurea-jacea), CC BY 4.0"
   },
   {
    "id": "centranthus_ruber",
@@ -1694,7 +1774,9 @@
    ],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=centranthus_ruber&season=spring&src=github",
-   "thumbnail": "thumbs/centranthus_ruber.png"
+   "thumbnail": "thumbs/centranthus_ruber.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Centranthus ruber by PlantMorph (https://plantmorph.com/plantes/centranthus-ruber), CC BY 4.0"
   },
   {
    "id": "cephalaria_gigantea",
@@ -1733,7 +1815,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=cephalaria_gigantea&season=spring&src=github",
-   "thumbnail": "thumbs/cephalaria_gigantea.png"
+   "thumbnail": "thumbs/cephalaria_gigantea.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Cephalaria gigantea by PlantMorph (https://plantmorph.com/plantes/cephalaria-gigantea), CC BY 4.0"
   },
   {
    "id": "cercidiphyllum_japonicum",
@@ -1771,7 +1855,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=cercidiphyllum_japonicum&season=spring&src=github",
-   "thumbnail": "thumbs/cercidiphyllum_japonicum.png"
+   "thumbnail": "thumbs/cercidiphyllum_japonicum.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Cercidiphyllum japonicum by PlantMorph (https://plantmorph.com/plantes/cercidiphyllum-japonicum), CC BY 4.0"
   },
   {
    "id": "chaenomeles_speciosa",
@@ -1810,7 +1896,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=chaenomeles_speciosa&season=spring&src=github",
-   "thumbnail": "thumbs/chaenomeles_speciosa.png"
+   "thumbnail": "thumbs/chaenomeles_speciosa.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Chaenomeles speciosa by PlantMorph (https://plantmorph.com/plantes/chaenomeles-speciosa), CC BY 4.0"
   },
   {
    "id": "chasmanthium_latifolium",
@@ -1851,7 +1939,9 @@
    ],
    "season": "summer",
    "page": "https://plantmorph.com/studio?species=chasmanthium_latifolium&season=summer&src=github",
-   "thumbnail": "thumbs/chasmanthium_latifolium.png"
+   "thumbnail": "thumbs/chasmanthium_latifolium.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Chasmanthium latifolium by PlantMorph (https://plantmorph.com/plantes/chasmanthium-latifolium), CC BY 4.0"
   },
   {
    "id": "chimonanthus_praecox",
@@ -1893,7 +1983,9 @@
    ],
    "season": "winter",
    "page": "https://plantmorph.com/studio?species=chimonanthus_praecox&season=winter&src=github",
-   "thumbnail": "thumbs/chimonanthus_praecox.png"
+   "thumbnail": "thumbs/chimonanthus_praecox.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Chimonanthus praecox by PlantMorph (https://plantmorph.com/plantes/chimonanthus-praecox), CC BY 4.0"
   },
   {
    "id": "cladrastis_kentukea",
@@ -1935,7 +2027,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=cladrastis_kentukea&season=spring&src=github",
-   "thumbnail": "thumbs/cladrastis_kentukea.png"
+   "thumbnail": "thumbs/cladrastis_kentukea.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Cladrastis kentukea by PlantMorph (https://plantmorph.com/plantes/cladrastis-kentukea), CC BY 4.0"
   },
   {
    "id": "clematis_montana",
@@ -1973,7 +2067,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=clematis_montana&season=spring&src=github",
-   "thumbnail": "thumbs/clematis_montana.png"
+   "thumbnail": "thumbs/clematis_montana.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Clematis montana by PlantMorph (https://plantmorph.com/plantes/clematis-montana), CC BY 4.0"
   },
   {
    "id": "clethra_alnifolia",
@@ -2014,7 +2110,9 @@
    ],
    "season": "summer",
    "page": "https://plantmorph.com/studio?species=clethra_alnifolia&season=summer&src=github",
-   "thumbnail": "thumbs/clethra_alnifolia.png"
+   "thumbnail": "thumbs/clethra_alnifolia.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Clethra alnifolia by PlantMorph (https://plantmorph.com/plantes/clethra-alnifolia), CC BY 4.0"
   },
   {
    "id": "colutea_arborescens",
@@ -2053,7 +2151,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=colutea_arborescens&season=spring&src=github",
-   "thumbnail": "thumbs/colutea_arborescens.png"
+   "thumbnail": "thumbs/colutea_arborescens.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Colutea arborescens by PlantMorph (https://plantmorph.com/plantes/colutea-arborescens), CC BY 4.0"
   },
   {
    "id": "coreopsis_verticillata",
@@ -2096,7 +2196,9 @@
    ],
    "season": "summer",
    "page": "https://plantmorph.com/studio?species=coreopsis_verticillata&season=summer&src=github",
-   "thumbnail": "thumbs/coreopsis_verticillata.png"
+   "thumbnail": "thumbs/coreopsis_verticillata.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Coreopsis verticillata by PlantMorph (https://plantmorph.com/plantes/coreopsis-verticillata), CC BY 4.0"
   },
   {
    "id": "cornus_alba",
@@ -2138,7 +2240,9 @@
    ],
    "season": "autumn",
    "page": "https://plantmorph.com/studio?species=cornus_alba&season=autumn&src=github",
-   "thumbnail": "thumbs/cornus_alba.png"
+   "thumbnail": "thumbs/cornus_alba.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Cornus alba by PlantMorph (https://plantmorph.com/plantes/cornus-alba), CC BY 4.0"
   },
   {
    "id": "cornus_florida",
@@ -2176,7 +2280,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=cornus_florida&season=spring&src=github",
-   "thumbnail": "thumbs/cornus_florida.png"
+   "thumbnail": "thumbs/cornus_florida.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Cornus florida by PlantMorph (https://plantmorph.com/plantes/cornus-florida), CC BY 4.0"
   },
   {
    "id": "cornus_kousa",
@@ -2217,7 +2323,9 @@
    ],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=cornus_kousa&season=spring&src=github",
-   "thumbnail": "thumbs/cornus_kousa.png"
+   "thumbnail": "thumbs/cornus_kousa.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Cornus kousa by PlantMorph (https://plantmorph.com/plantes/cornus-kousa), CC BY 4.0"
   },
   {
    "id": "corylus_avellana",
@@ -2259,7 +2367,9 @@
    ],
    "season": "winter",
    "page": "https://plantmorph.com/studio?species=corylus_avellana&season=winter&src=github",
-   "thumbnail": "thumbs/corylus_avellana.png"
+   "thumbnail": "thumbs/corylus_avellana.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Corylus avellana by PlantMorph (https://plantmorph.com/plantes/corylus-avellana), CC BY 4.0"
   },
   {
    "id": "crocosmia_x_crocosmiiflora",
@@ -2298,7 +2408,9 @@
    "packs": [],
    "season": "summer",
    "page": "https://plantmorph.com/studio?species=crocosmia_x_crocosmiiflora&season=summer&src=github",
-   "thumbnail": "thumbs/crocosmia_x_crocosmiiflora.png"
+   "thumbnail": "thumbs/crocosmia_x_crocosmiiflora.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Crocosmia × crocosmiiflora by PlantMorph (https://plantmorph.com/plantes/crocosmia-x-crocosmiiflora), CC BY 4.0"
   },
   {
    "id": "crocus_vernus",
@@ -2337,7 +2449,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=crocus_vernus&season=spring&src=github",
-   "thumbnail": "thumbs/crocus_vernus.png"
+   "thumbnail": "thumbs/crocus_vernus.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Crocus vernus by PlantMorph (https://plantmorph.com/plantes/crocus-vernus), CC BY 4.0"
   },
   {
    "id": "cupressus_sempervirens",
@@ -2376,7 +2490,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=cupressus_sempervirens&season=spring&src=github",
-   "thumbnail": "thumbs/cupressus_sempervirens.png"
+   "thumbnail": "thumbs/cupressus_sempervirens.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Cupressus sempervirens by PlantMorph (https://plantmorph.com/plantes/cupressus-sempervirens), CC BY 4.0"
   },
   {
    "id": "cydonia_oblonga",
@@ -2415,7 +2531,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=cydonia_oblonga&season=spring&src=github",
-   "thumbnail": "thumbs/cydonia_oblonga.png"
+   "thumbnail": "thumbs/cydonia_oblonga.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Cydonia oblonga by PlantMorph (https://plantmorph.com/plantes/cydonia-oblonga), CC BY 4.0"
   },
   {
    "id": "daphne_odora",
@@ -2454,7 +2572,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=daphne_odora&season=spring&src=github",
-   "thumbnail": "thumbs/daphne_odora.png"
+   "thumbnail": "thumbs/daphne_odora.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Daphne odora by PlantMorph (https://plantmorph.com/plantes/daphne-odora), CC BY 4.0"
   },
   {
    "id": "daucus_carota",
@@ -2494,7 +2614,9 @@
    "packs": [],
    "season": "summer",
    "page": "https://plantmorph.com/studio?species=daucus_carota&season=summer&src=github",
-   "thumbnail": "thumbs/daucus_carota.png"
+   "thumbnail": "thumbs/daucus_carota.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Daucus carota by PlantMorph (https://plantmorph.com/plantes/daucus-carota), CC BY 4.0"
   },
   {
    "id": "davidia_involucrata",
@@ -2532,7 +2654,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=davidia_involucrata&season=spring&src=github",
-   "thumbnail": "thumbs/davidia_involucrata.png"
+   "thumbnail": "thumbs/davidia_involucrata.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Davidia involucrata by PlantMorph (https://plantmorph.com/plantes/davidia-involucrata), CC BY 4.0"
   },
   {
    "id": "delphinium_elatum",
@@ -2570,7 +2694,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=delphinium_elatum&season=spring&src=github",
-   "thumbnail": "thumbs/delphinium_elatum.png"
+   "thumbnail": "thumbs/delphinium_elatum.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Delphinium elatum by PlantMorph (https://plantmorph.com/plantes/delphinium-elatum), CC BY 4.0"
   },
   {
    "id": "deutzia_gracilis",
@@ -2611,7 +2737,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=deutzia_gracilis&season=spring&src=github",
-   "thumbnail": "thumbs/deutzia_gracilis.png"
+   "thumbnail": "thumbs/deutzia_gracilis.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Deutzia gracilis by PlantMorph (https://plantmorph.com/plantes/deutzia-gracilis), CC BY 4.0"
   },
   {
    "id": "dianthus_plumarius",
@@ -2650,7 +2778,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=dianthus_plumarius&season=spring&src=github",
-   "thumbnail": "thumbs/dianthus_plumarius.png"
+   "thumbnail": "thumbs/dianthus_plumarius.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Dianthus plumarius by PlantMorph (https://plantmorph.com/plantes/dianthus-plumarius), CC BY 4.0"
   },
   {
    "id": "digitalis_purpurea",
@@ -2692,7 +2822,9 @@
    ],
    "season": "summer",
    "page": "https://plantmorph.com/studio?species=digitalis_purpurea&season=summer&src=github",
-   "thumbnail": "thumbs/digitalis_purpurea.png"
+   "thumbnail": "thumbs/digitalis_purpurea.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Digitalis purpurea by PlantMorph (https://plantmorph.com/plantes/digitalis-purpurea), CC BY 4.0"
   },
   {
    "id": "doronicum_orientale",
@@ -2730,7 +2862,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=doronicum_orientale&season=spring&src=github",
-   "thumbnail": "thumbs/doronicum_orientale.png"
+   "thumbnail": "thumbs/doronicum_orientale.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Doronicum orientale by PlantMorph (https://plantmorph.com/plantes/doronicum-orientale), CC BY 4.0"
   },
   {
    "id": "dryopteris_filix_mas",
@@ -2768,7 +2902,9 @@
    ],
    "season": "summer",
    "page": "https://plantmorph.com/studio?species=dryopteris_filix_mas&season=summer&src=github",
-   "thumbnail": "thumbs/dryopteris_filix_mas.png"
+   "thumbnail": "thumbs/dryopteris_filix_mas.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Dryopteris filix-mas by PlantMorph (https://plantmorph.com/plantes/dryopteris-filix-mas), CC BY 4.0"
   },
   {
    "id": "echeveria_elegans",
@@ -2812,7 +2948,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=echeveria_elegans&season=spring&src=github",
-   "thumbnail": "thumbs/echeveria_elegans.png"
+   "thumbnail": "thumbs/echeveria_elegans.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Echeveria elegans by PlantMorph (https://plantmorph.com/plantes/echeveria-elegans), CC BY 4.0"
   },
   {
    "id": "echinacea_purpurea",
@@ -2852,7 +2990,9 @@
    ],
    "season": "summer",
    "page": "https://plantmorph.com/studio?species=echinacea_purpurea&season=summer&src=github",
-   "thumbnail": "thumbs/echinacea_purpurea.png"
+   "thumbnail": "thumbs/echinacea_purpurea.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Echinacea purpurea by PlantMorph (https://plantmorph.com/plantes/echinacea-purpurea), CC BY 4.0"
   },
   {
    "id": "echinacea_purpurea_magnus",
@@ -2893,7 +3033,9 @@
    "packs": [],
    "season": "summer",
    "page": "https://plantmorph.com/studio?species=echinacea_purpurea_magnus&season=summer&src=github",
-   "thumbnail": "thumbs/echinacea_purpurea_magnus.png"
+   "thumbnail": "thumbs/echinacea_purpurea_magnus.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Echinacea purpurea 'Magnus' 'Magnus' by PlantMorph (https://plantmorph.com/plantes/echinacea-purpurea-magnus), CC BY 4.0"
   },
   {
    "id": "echinops_ritro",
@@ -2936,7 +3078,9 @@
    ],
    "season": "summer",
    "page": "https://plantmorph.com/studio?species=echinops_ritro&season=summer&src=github",
-   "thumbnail": "thumbs/echinops_ritro.png"
+   "thumbnail": "thumbs/echinops_ritro.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Echinops ritro by PlantMorph (https://plantmorph.com/plantes/echinops-ritro), CC BY 4.0"
   },
   {
    "id": "enkianthus_campanulatus",
@@ -2973,7 +3117,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=enkianthus_campanulatus&season=spring&src=github",
-   "thumbnail": "thumbs/enkianthus_campanulatus.png"
+   "thumbnail": "thumbs/enkianthus_campanulatus.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Enkianthus campanulatus by PlantMorph (https://plantmorph.com/plantes/enkianthus-campanulatus), CC BY 4.0"
   },
   {
    "id": "eragrostis_spectabilis",
@@ -3014,7 +3160,9 @@
    ],
    "season": "summer",
    "page": "https://plantmorph.com/studio?species=eragrostis_spectabilis&season=summer&src=github",
-   "thumbnail": "thumbs/eragrostis_spectabilis.png"
+   "thumbnail": "thumbs/eragrostis_spectabilis.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Eragrostis spectabilis by PlantMorph (https://plantmorph.com/plantes/eragrostis-spectabilis), CC BY 4.0"
   },
   {
    "id": "escallonia_rubra",
@@ -3054,7 +3202,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=escallonia_rubra&season=spring&src=github",
-   "thumbnail": "thumbs/escallonia_rubra.png"
+   "thumbnail": "thumbs/escallonia_rubra.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Escallonia rubra by PlantMorph (https://plantmorph.com/plantes/escallonia-rubra), CC BY 4.0"
   },
   {
    "id": "euonymus_alatus",
@@ -3095,7 +3245,9 @@
    ],
    "season": "autumn",
    "page": "https://plantmorph.com/studio?species=euonymus_alatus&season=autumn&src=github",
-   "thumbnail": "thumbs/euonymus_alatus.png"
+   "thumbnail": "thumbs/euonymus_alatus.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Euonymus alatus by PlantMorph (https://plantmorph.com/plantes/euonymus-alatus), CC BY 4.0"
   },
   {
    "id": "euonymus_japonicus",
@@ -3132,7 +3284,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=euonymus_japonicus&season=spring&src=github",
-   "thumbnail": "thumbs/euonymus_japonicus.png"
+   "thumbnail": "thumbs/euonymus_japonicus.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Euonymus japonicus by PlantMorph (https://plantmorph.com/plantes/euonymus-japonicus), CC BY 4.0"
   },
   {
    "id": "filipendula_ulmaria",
@@ -3171,7 +3325,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=filipendula_ulmaria&season=spring&src=github",
-   "thumbnail": "thumbs/filipendula_ulmaria.png"
+   "thumbnail": "thumbs/filipendula_ulmaria.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Filipendula ulmaria by PlantMorph (https://plantmorph.com/plantes/filipendula-ulmaria), CC BY 4.0"
   },
   {
    "id": "fothergilla_major",
@@ -3211,7 +3367,9 @@
    ],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=fothergilla_major&season=spring&src=github",
-   "thumbnail": "thumbs/fothergilla_major.png"
+   "thumbnail": "thumbs/fothergilla_major.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Fothergilla major by PlantMorph (https://plantmorph.com/plantes/fothergilla-major), CC BY 4.0"
   },
   {
    "id": "fraxinus_ornus",
@@ -3250,7 +3408,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=fraxinus_ornus&season=spring&src=github",
-   "thumbnail": "thumbs/fraxinus_ornus.png"
+   "thumbnail": "thumbs/fraxinus_ornus.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Fraxinus ornus by PlantMorph (https://plantmorph.com/plantes/fraxinus-ornus), CC BY 4.0"
   },
   {
    "id": "fritillaria_meleagris",
@@ -3290,7 +3450,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=fritillaria_meleagris&season=spring&src=github",
-   "thumbnail": "thumbs/fritillaria_meleagris.png"
+   "thumbnail": "thumbs/fritillaria_meleagris.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Fritillaria meleagris by PlantMorph (https://plantmorph.com/plantes/fritillaria-meleagris), CC BY 4.0"
   },
   {
    "id": "fuchsia_magellanica",
@@ -3329,7 +3491,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=fuchsia_magellanica&season=spring&src=github",
-   "thumbnail": "thumbs/fuchsia_magellanica.png"
+   "thumbnail": "thumbs/fuchsia_magellanica.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Fuchsia magellanica by PlantMorph (https://plantmorph.com/plantes/fuchsia-magellanica), CC BY 4.0"
   },
   {
    "id": "gaillardia_x_grandiflora",
@@ -3371,7 +3535,9 @@
    "packs": [],
    "season": "summer",
    "page": "https://plantmorph.com/studio?species=gaillardia_x_grandiflora&season=summer&src=github",
-   "thumbnail": "thumbs/gaillardia_x_grandiflora.png"
+   "thumbnail": "thumbs/gaillardia_x_grandiflora.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Gaillardia × grandiflora by PlantMorph (https://plantmorph.com/plantes/gaillardia-x-grandiflora), CC BY 4.0"
   },
   {
    "id": "galanthus_nivalis",
@@ -3409,7 +3575,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=galanthus_nivalis&season=spring&src=github",
-   "thumbnail": "thumbs/galanthus_nivalis.png"
+   "thumbnail": "thumbs/galanthus_nivalis.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Galanthus nivalis by PlantMorph (https://plantmorph.com/plantes/galanthus-nivalis), CC BY 4.0"
   },
   {
    "id": "gentiana_asclepiadea",
@@ -3451,7 +3619,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=gentiana_asclepiadea&season=spring&src=github",
-   "thumbnail": "thumbs/gentiana_asclepiadea.png"
+   "thumbnail": "thumbs/gentiana_asclepiadea.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Gentiana asclepiadea by PlantMorph (https://plantmorph.com/plantes/gentiana-asclepiadea), CC BY 4.0"
   },
   {
    "id": "geum_totally_tangerine",
@@ -3492,7 +3662,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=geum_totally_tangerine&season=spring&src=github",
-   "thumbnail": "thumbs/geum_totally_tangerine.png"
+   "thumbnail": "thumbs/geum_totally_tangerine.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Geum ‘Totally Tangerine’ by PlantMorph (https://plantmorph.com/plantes/geum-totally-tangerine), CC BY 4.0"
   },
   {
    "id": "ginkgo_biloba",
@@ -3531,7 +3703,9 @@
    ],
    "season": "summer",
    "page": "https://plantmorph.com/studio?species=ginkgo_biloba&season=summer&src=github",
-   "thumbnail": "thumbs/ginkgo_biloba.png"
+   "thumbnail": "thumbs/ginkgo_biloba.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Ginkgo biloba by PlantMorph (https://plantmorph.com/plantes/ginkgo-biloba), CC BY 4.0"
   },
   {
    "id": "hakonechloa_macra",
@@ -3573,7 +3747,9 @@
    ],
    "season": "summer",
    "page": "https://plantmorph.com/studio?species=hakonechloa_macra&season=summer&src=github",
-   "thumbnail": "thumbs/hakonechloa_macra.png"
+   "thumbnail": "thumbs/hakonechloa_macra.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Hakonechloa macra by PlantMorph (https://plantmorph.com/plantes/hakonechloa-macra), CC BY 4.0"
   },
   {
    "id": "helenium_autumnale",
@@ -3616,7 +3792,9 @@
    ],
    "season": "summer",
    "page": "https://plantmorph.com/studio?species=helenium_autumnale&season=summer&src=github",
-   "thumbnail": "thumbs/helenium_autumnale.png"
+   "thumbnail": "thumbs/helenium_autumnale.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Helenium autumnale by PlantMorph (https://plantmorph.com/plantes/helenium-autumnale), CC BY 4.0"
   },
   {
    "id": "helictotrichon_sempervirens",
@@ -3657,7 +3835,9 @@
    ],
    "season": "summer",
    "page": "https://plantmorph.com/studio?species=helictotrichon_sempervirens&season=summer&src=github",
-   "thumbnail": "thumbs/helictotrichon_sempervirens.png"
+   "thumbnail": "thumbs/helictotrichon_sempervirens.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Helictotrichon sempervirens by PlantMorph (https://plantmorph.com/plantes/helictotrichon-sempervirens), CC BY 4.0"
   },
   {
    "id": "helleborus_niger",
@@ -3705,7 +3885,9 @@
    ],
    "season": "winter",
    "page": "https://plantmorph.com/studio?species=helleborus_niger&season=winter&src=github",
-   "thumbnail": "thumbs/helleborus_niger.png"
+   "thumbnail": "thumbs/helleborus_niger.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Helleborus niger by PlantMorph (https://plantmorph.com/plantes/helleborus-niger), CC BY 4.0"
   },
   {
    "id": "hemerocallis_fulva",
@@ -3746,7 +3928,9 @@
    "packs": [],
    "season": "summer",
    "page": "https://plantmorph.com/studio?species=hemerocallis_fulva&season=summer&src=github",
-   "thumbnail": "thumbs/hemerocallis_fulva.png"
+   "thumbnail": "thumbs/hemerocallis_fulva.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Hemerocallis fulva by PlantMorph (https://plantmorph.com/plantes/hemerocallis-fulva), CC BY 4.0"
   },
   {
    "id": "heuchera_micrantha",
@@ -3785,7 +3969,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=heuchera_micrantha&season=spring&src=github",
-   "thumbnail": "thumbs/heuchera_micrantha.png"
+   "thumbnail": "thumbs/heuchera_micrantha.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Heuchera micrantha by PlantMorph (https://plantmorph.com/plantes/heuchera-micrantha), CC BY 4.0"
   },
   {
    "id": "hosta_halcyon",
@@ -3832,7 +4018,9 @@
    ],
    "season": "summer",
    "page": "https://plantmorph.com/studio?species=hosta_halcyon&season=summer&src=github",
-   "thumbnail": "thumbs/hosta_halcyon.png"
+   "thumbnail": "thumbs/hosta_halcyon.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Hosta (Tardiana Group) 'Halcyon' 'Halcyon' by PlantMorph (https://plantmorph.com/plantes/hosta-halcyon), CC BY 4.0"
   },
   {
    "id": "hyacinthoides_non_scripta",
@@ -3870,7 +4058,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=hyacinthoides_non_scripta&season=spring&src=github",
-   "thumbnail": "thumbs/hyacinthoides_non_scripta.png"
+   "thumbnail": "thumbs/hyacinthoides_non_scripta.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Hyacinthoides non-scripta by PlantMorph (https://plantmorph.com/plantes/hyacinthoides-non-scripta), CC BY 4.0"
   },
   {
    "id": "hyacinthus_orientalis",
@@ -3908,7 +4098,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=hyacinthus_orientalis&season=spring&src=github",
-   "thumbnail": "thumbs/hyacinthus_orientalis.png"
+   "thumbnail": "thumbs/hyacinthus_orientalis.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Hyacinthus orientalis by PlantMorph (https://plantmorph.com/plantes/hyacinthus-orientalis), CC BY 4.0"
   },
   {
    "id": "hydrangea_paniculata",
@@ -3955,7 +4147,9 @@
    ],
    "season": "summer",
    "page": "https://plantmorph.com/studio?species=hydrangea_paniculata&season=summer&src=github",
-   "thumbnail": "thumbs/hydrangea_paniculata.png"
+   "thumbnail": "thumbs/hydrangea_paniculata.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Hydrangea paniculata by PlantMorph (https://plantmorph.com/plantes/hydrangea-paniculata), CC BY 4.0"
   },
   {
    "id": "hydrangea_quercifolia",
@@ -3993,7 +4187,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=hydrangea_quercifolia&season=spring&src=github",
-   "thumbnail": "thumbs/hydrangea_quercifolia.png"
+   "thumbnail": "thumbs/hydrangea_quercifolia.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Hydrangea quercifolia by PlantMorph (https://plantmorph.com/plantes/hydrangea-quercifolia), CC BY 4.0"
   },
   {
    "id": "hypericum_hidcote",
@@ -4033,7 +4229,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=hypericum_hidcote&season=spring&src=github",
-   "thumbnail": "thumbs/hypericum_hidcote.png"
+   "thumbnail": "thumbs/hypericum_hidcote.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Hypericum ‘Hidcote’ by PlantMorph (https://plantmorph.com/plantes/hypericum-hidcote), CC BY 4.0"
   },
   {
    "id": "imperata_cylindrica_red_baron",
@@ -4071,7 +4269,9 @@
    "packs": [],
    "season": "summer",
    "page": "https://plantmorph.com/studio?species=imperata_cylindrica_red_baron&season=summer&src=github",
-   "thumbnail": "thumbs/imperata_cylindrica_red_baron.png"
+   "thumbnail": "thumbs/imperata_cylindrica_red_baron.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Imperata cylindrica ‘Red Baron’ by PlantMorph (https://plantmorph.com/plantes/imperata-cylindrica-red-baron), CC BY 4.0"
   },
   {
    "id": "iris_sibirica",
@@ -4114,7 +4314,9 @@
    "packs": [],
    "season": "summer",
    "page": "https://plantmorph.com/studio?species=iris_sibirica&season=summer&src=github",
-   "thumbnail": "thumbs/iris_sibirica.png"
+   "thumbnail": "thumbs/iris_sibirica.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Iris sibirica by PlantMorph (https://plantmorph.com/plantes/iris-sibirica), CC BY 4.0"
   },
   {
    "id": "kerria_japonica",
@@ -4153,7 +4355,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=kerria_japonica&season=spring&src=github",
-   "thumbnail": "thumbs/kerria_japonica.png"
+   "thumbnail": "thumbs/kerria_japonica.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Kerria japonica by PlantMorph (https://plantmorph.com/plantes/kerria-japonica), CC BY 4.0"
   },
   {
    "id": "knautia_arvensis",
@@ -4192,7 +4396,9 @@
    "packs": [],
    "season": "summer",
    "page": "https://plantmorph.com/studio?species=knautia_arvensis&season=summer&src=github",
-   "thumbnail": "thumbs/knautia_arvensis.png"
+   "thumbnail": "thumbs/knautia_arvensis.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Knautia arvensis by PlantMorph (https://plantmorph.com/plantes/knautia-arvensis), CC BY 4.0"
   },
   {
    "id": "knautia_macedonica",
@@ -4235,7 +4441,9 @@
    ],
    "season": "summer",
    "page": "https://plantmorph.com/studio?species=knautia_macedonica&season=summer&src=github",
-   "thumbnail": "thumbs/knautia_macedonica.png"
+   "thumbnail": "thumbs/knautia_macedonica.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Knautia macedonica by PlantMorph (https://plantmorph.com/plantes/knautia-macedonica), CC BY 4.0"
   },
   {
    "id": "kniphofia_uvaria",
@@ -4280,7 +4488,9 @@
    ],
    "season": "summer",
    "page": "https://plantmorph.com/studio?species=kniphofia_uvaria&season=summer&src=github",
-   "thumbnail": "thumbs/kniphofia_uvaria.png"
+   "thumbnail": "thumbs/kniphofia_uvaria.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Kniphofia uvaria by PlantMorph (https://plantmorph.com/plantes/kniphofia-uvaria), CC BY 4.0"
   },
   {
    "id": "kolkwitzia_amabilis",
@@ -4318,7 +4528,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=kolkwitzia_amabilis&season=spring&src=github",
-   "thumbnail": "thumbs/kolkwitzia_amabilis.png"
+   "thumbnail": "thumbs/kolkwitzia_amabilis.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Kolkwitzia amabilis by PlantMorph (https://plantmorph.com/plantes/kolkwitzia-amabilis), CC BY 4.0"
   },
   {
    "id": "laburnum_anagyroides",
@@ -4356,7 +4568,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=laburnum_anagyroides&season=spring&src=github",
-   "thumbnail": "thumbs/laburnum_anagyroides.png"
+   "thumbnail": "thumbs/laburnum_anagyroides.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Laburnum anagyroides by PlantMorph (https://plantmorph.com/plantes/laburnum-anagyroides), CC BY 4.0"
   },
   {
    "id": "lamprocapnos_spectabilis",
@@ -4395,7 +4609,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=lamprocapnos_spectabilis&season=spring&src=github",
-   "thumbnail": "thumbs/lamprocapnos_spectabilis.png"
+   "thumbnail": "thumbs/lamprocapnos_spectabilis.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Lamprocapnos spectabilis by PlantMorph (https://plantmorph.com/plantes/lamprocapnos-spectabilis), CC BY 4.0"
   },
   {
    "id": "larix_decidua",
@@ -4434,7 +4650,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=larix_decidua&season=spring&src=github",
-   "thumbnail": "thumbs/larix_decidua.png"
+   "thumbnail": "thumbs/larix_decidua.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Larix decidua by PlantMorph (https://plantmorph.com/plantes/larix-decidua), CC BY 4.0"
   },
   {
    "id": "lavandula_angustifolia_hidcote",
@@ -4479,7 +4697,9 @@
    ],
    "season": "summer",
    "page": "https://plantmorph.com/studio?species=lavandula_angustifolia_hidcote&season=summer&src=github",
-   "thumbnail": "thumbs/lavandula_angustifolia_hidcote.png"
+   "thumbnail": "thumbs/lavandula_angustifolia_hidcote.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Lavandula angustifolia 'Hidcote' 'Hidcote' by PlantMorph (https://plantmorph.com/plantes/lavandula-angustifolia-hidcote), CC BY 4.0"
   },
   {
    "id": "lespedeza_thunbergii",
@@ -4517,7 +4737,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=lespedeza_thunbergii&season=spring&src=github",
-   "thumbnail": "thumbs/lespedeza_thunbergii.png"
+   "thumbnail": "thumbs/lespedeza_thunbergii.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Lespedeza thunbergii by PlantMorph (https://plantmorph.com/plantes/lespedeza-thunbergii), CC BY 4.0"
   },
   {
    "id": "liatris_spicata",
@@ -4559,7 +4781,9 @@
    ],
    "season": "summer",
    "page": "https://plantmorph.com/studio?species=liatris_spicata&season=summer&src=github",
-   "thumbnail": "thumbs/liatris_spicata.png"
+   "thumbnail": "thumbs/liatris_spicata.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Liatris spicata by PlantMorph (https://plantmorph.com/plantes/liatris-spicata), CC BY 4.0"
   },
   {
    "id": "ligularia_dentata",
@@ -4598,7 +4822,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=ligularia_dentata&season=spring&src=github",
-   "thumbnail": "thumbs/ligularia_dentata.png"
+   "thumbnail": "thumbs/ligularia_dentata.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Ligularia dentata by PlantMorph (https://plantmorph.com/plantes/ligularia-dentata), CC BY 4.0"
   },
   {
    "id": "lilium_martagon",
@@ -4637,7 +4863,9 @@
    "packs": [],
    "season": "summer",
    "page": "https://plantmorph.com/studio?species=lilium_martagon&season=summer&src=github",
-   "thumbnail": "thumbs/lilium_martagon.png"
+   "thumbnail": "thumbs/lilium_martagon.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Lilium martagon by PlantMorph (https://plantmorph.com/plantes/lilium-martagon), CC BY 4.0"
   },
   {
    "id": "lindera_benzoin",
@@ -4675,7 +4903,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=lindera_benzoin&season=spring&src=github",
-   "thumbnail": "thumbs/lindera_benzoin.png"
+   "thumbnail": "thumbs/lindera_benzoin.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Lindera benzoin by PlantMorph (https://plantmorph.com/plantes/lindera-benzoin), CC BY 4.0"
   },
   {
    "id": "liquidambar_styraciflua",
@@ -4713,7 +4943,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=liquidambar_styraciflua&season=spring&src=github",
-   "thumbnail": "thumbs/liquidambar_styraciflua.png"
+   "thumbnail": "thumbs/liquidambar_styraciflua.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Liquidambar styraciflua by PlantMorph (https://plantmorph.com/plantes/liquidambar-styraciflua), CC BY 4.0"
   },
   {
    "id": "liriope_muscari",
@@ -4755,7 +4987,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=liriope_muscari&season=spring&src=github",
-   "thumbnail": "thumbs/liriope_muscari.png"
+   "thumbnail": "thumbs/liriope_muscari.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Liriope muscari by PlantMorph (https://plantmorph.com/plantes/liriope-muscari), CC BY 4.0"
   },
   {
    "id": "lotus_corniculatus",
@@ -4795,7 +5029,9 @@
    "packs": [],
    "season": "summer",
    "page": "https://plantmorph.com/studio?species=lotus_corniculatus&season=summer&src=github",
-   "thumbnail": "thumbs/lotus_corniculatus.png"
+   "thumbnail": "thumbs/lotus_corniculatus.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Lotus corniculatus by PlantMorph (https://plantmorph.com/plantes/lotus-corniculatus), CC BY 4.0"
   },
   {
    "id": "lunaria_rediviva",
@@ -4833,7 +5069,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=lunaria_rediviva&season=spring&src=github",
-   "thumbnail": "thumbs/lunaria_rediviva.png"
+   "thumbnail": "thumbs/lunaria_rediviva.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Lunaria rediviva by PlantMorph (https://plantmorph.com/plantes/lunaria-rediviva), CC BY 4.0"
   },
   {
    "id": "lupinus_polyphyllus",
@@ -4872,7 +5110,9 @@
    "packs": [],
    "season": "summer",
    "page": "https://plantmorph.com/studio?species=lupinus_polyphyllus&season=summer&src=github",
-   "thumbnail": "thumbs/lupinus_polyphyllus.png"
+   "thumbnail": "thumbs/lupinus_polyphyllus.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Lupinus polyphyllus by PlantMorph (https://plantmorph.com/plantes/lupinus-polyphyllus), CC BY 4.0"
   },
   {
    "id": "lysimachia_clethroides",
@@ -4911,7 +5151,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=lysimachia_clethroides&season=spring&src=github",
-   "thumbnail": "thumbs/lysimachia_clethroides.png"
+   "thumbnail": "thumbs/lysimachia_clethroides.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Lysimachia clethroides by PlantMorph (https://plantmorph.com/plantes/lysimachia-clethroides), CC BY 4.0"
   },
   {
    "id": "mahonia_aquifolium",
@@ -4948,7 +5190,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=mahonia_aquifolium&season=spring&src=github",
-   "thumbnail": "thumbs/mahonia_aquifolium.png"
+   "thumbnail": "thumbs/mahonia_aquifolium.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Mahonia aquifolium by PlantMorph (https://plantmorph.com/plantes/mahonia-aquifolium), CC BY 4.0"
   },
   {
    "id": "mespilus_germanica",
@@ -4986,7 +5230,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=mespilus_germanica&season=spring&src=github",
-   "thumbnail": "thumbs/mespilus_germanica.png"
+   "thumbnail": "thumbs/mespilus_germanica.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Mespilus germanica by PlantMorph (https://plantmorph.com/plantes/mespilus-germanica), CC BY 4.0"
   },
   {
    "id": "metasequoia_glyptostroboides",
@@ -5021,7 +5267,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=metasequoia_glyptostroboides&season=spring&src=github",
-   "thumbnail": "thumbs/metasequoia_glyptostroboides.png"
+   "thumbnail": "thumbs/metasequoia_glyptostroboides.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Metasequoia glyptostroboides by PlantMorph (https://plantmorph.com/plantes/metasequoia-glyptostroboides), CC BY 4.0"
   },
   {
    "id": "miscanthus_sinensis",
@@ -5060,7 +5308,9 @@
    ],
    "season": "autumn",
    "page": "https://plantmorph.com/studio?species=miscanthus_sinensis&season=autumn&src=github",
-   "thumbnail": "thumbs/miscanthus_sinensis.png"
+   "thumbnail": "thumbs/miscanthus_sinensis.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Miscanthus sinensis by PlantMorph (https://plantmorph.com/plantes/miscanthus-sinensis), CC BY 4.0"
   },
   {
    "id": "molinia_caerulea",
@@ -5103,7 +5353,9 @@
    ],
    "season": "summer",
    "page": "https://plantmorph.com/studio?species=molinia_caerulea&season=summer&src=github",
-   "thumbnail": "thumbs/molinia_caerulea.png"
+   "thumbnail": "thumbs/molinia_caerulea.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Molinia caerulea by PlantMorph (https://plantmorph.com/plantes/molinia-caerulea), CC BY 4.0"
   },
   {
    "id": "monarda_didyma",
@@ -5145,7 +5397,9 @@
    ],
    "season": "summer",
    "page": "https://plantmorph.com/studio?species=monarda_didyma&season=summer&src=github",
-   "thumbnail": "thumbs/monarda_didyma.png"
+   "thumbnail": "thumbs/monarda_didyma.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Monarda didyma by PlantMorph (https://plantmorph.com/plantes/monarda-didyma), CC BY 4.0"
   },
   {
    "id": "muscari_armeniacum",
@@ -5183,7 +5437,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=muscari_armeniacum&season=spring&src=github",
-   "thumbnail": "thumbs/muscari_armeniacum.png"
+   "thumbnail": "thumbs/muscari_armeniacum.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Muscari armeniacum by PlantMorph (https://plantmorph.com/plantes/muscari-armeniacum), CC BY 4.0"
   },
   {
    "id": "myrtus_communis",
@@ -5225,7 +5481,9 @@
    ],
    "season": "summer",
    "page": "https://plantmorph.com/studio?species=myrtus_communis&season=summer&src=github",
-   "thumbnail": "thumbs/myrtus_communis.png"
+   "thumbnail": "thumbs/myrtus_communis.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Myrtus communis by PlantMorph (https://plantmorph.com/plantes/myrtus-communis), CC BY 4.0"
   },
   {
    "id": "narcissus_pseudonarcissus",
@@ -5265,7 +5523,9 @@
    ],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=narcissus_pseudonarcissus&season=spring&src=github",
-   "thumbnail": "thumbs/narcissus_pseudonarcissus.png"
+   "thumbnail": "thumbs/narcissus_pseudonarcissus.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Narcissus pseudonarcissus by PlantMorph (https://plantmorph.com/plantes/narcissus-pseudonarcissus), CC BY 4.0"
   },
   {
    "id": "nerium_oleander",
@@ -5308,7 +5568,9 @@
    ],
    "season": "summer",
    "page": "https://plantmorph.com/studio?species=nerium_oleander&season=summer&src=github",
-   "thumbnail": "thumbs/nerium_oleander.png"
+   "thumbnail": "thumbs/nerium_oleander.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Nerium oleander by PlantMorph (https://plantmorph.com/plantes/nerium-oleander), CC BY 4.0"
   },
   {
    "id": "nyssa_sylvatica",
@@ -5346,7 +5608,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=nyssa_sylvatica&season=spring&src=github",
-   "thumbnail": "thumbs/nyssa_sylvatica.png"
+   "thumbnail": "thumbs/nyssa_sylvatica.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Nyssa sylvatica by PlantMorph (https://plantmorph.com/plantes/nyssa-sylvatica), CC BY 4.0"
   },
   {
    "id": "origanum_vulgare",
@@ -5385,7 +5649,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=origanum_vulgare&season=spring&src=github",
-   "thumbnail": "thumbs/origanum_vulgare.png"
+   "thumbnail": "thumbs/origanum_vulgare.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Origanum vulgare by PlantMorph (https://plantmorph.com/plantes/origanum-vulgare), CC BY 4.0"
   },
   {
    "id": "osmanthus_heterophyllus",
@@ -5426,7 +5692,9 @@
    ],
    "season": "autumn",
    "page": "https://plantmorph.com/studio?species=osmanthus_heterophyllus&season=autumn&src=github",
-   "thumbnail": "thumbs/osmanthus_heterophyllus.png"
+   "thumbnail": "thumbs/osmanthus_heterophyllus.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Osmanthus heterophyllus by PlantMorph (https://plantmorph.com/plantes/osmanthus-heterophyllus), CC BY 4.0"
   },
   {
    "id": "ostrya_carpinifolia",
@@ -5465,7 +5733,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=ostrya_carpinifolia&season=spring&src=github",
-   "thumbnail": "thumbs/ostrya_carpinifolia.png"
+   "thumbnail": "thumbs/ostrya_carpinifolia.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Ostrya carpinifolia by PlantMorph (https://plantmorph.com/plantes/ostrya-carpinifolia), CC BY 4.0"
   },
   {
    "id": "oxydendrum_arboreum",
@@ -5503,7 +5773,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=oxydendrum_arboreum&season=spring&src=github",
-   "thumbnail": "thumbs/oxydendrum_arboreum.png"
+   "thumbnail": "thumbs/oxydendrum_arboreum.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Oxydendrum arboreum by PlantMorph (https://plantmorph.com/plantes/oxydendrum-arboreum), CC BY 4.0"
   },
   {
    "id": "panicum_virgatum",
@@ -5544,7 +5816,9 @@
    ],
    "season": "summer",
    "page": "https://plantmorph.com/studio?species=panicum_virgatum&season=summer&src=github",
-   "thumbnail": "thumbs/panicum_virgatum.png"
+   "thumbnail": "thumbs/panicum_virgatum.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Panicum virgatum by PlantMorph (https://plantmorph.com/plantes/panicum-virgatum), CC BY 4.0"
   },
   {
    "id": "papaver_orientale",
@@ -5583,7 +5857,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=papaver_orientale&season=spring&src=github",
-   "thumbnail": "thumbs/papaver_orientale.png"
+   "thumbnail": "thumbs/papaver_orientale.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Papaver orientale by PlantMorph (https://plantmorph.com/plantes/papaver-orientale), CC BY 4.0"
   },
   {
    "id": "papaver_rhoeas",
@@ -5627,7 +5903,9 @@
    ],
    "season": "summer",
    "page": "https://plantmorph.com/studio?species=papaver_rhoeas&season=summer&src=github",
-   "thumbnail": "thumbs/papaver_rhoeas.png"
+   "thumbnail": "thumbs/papaver_rhoeas.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Papaver rhoeas by PlantMorph (https://plantmorph.com/plantes/papaver-rhoeas), CC BY 4.0"
   },
   {
    "id": "paulownia_tomentosa",
@@ -5665,7 +5943,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=paulownia_tomentosa&season=spring&src=github",
-   "thumbnail": "thumbs/paulownia_tomentosa.png"
+   "thumbnail": "thumbs/paulownia_tomentosa.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Paulownia tomentosa by PlantMorph (https://plantmorph.com/plantes/paulownia-tomentosa), CC BY 4.0"
   },
   {
    "id": "penstemon_digitalis",
@@ -5703,7 +5983,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=penstemon_digitalis&season=spring&src=github",
-   "thumbnail": "thumbs/penstemon_digitalis.png"
+   "thumbnail": "thumbs/penstemon_digitalis.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Penstemon digitalis by PlantMorph (https://plantmorph.com/plantes/penstemon-digitalis), CC BY 4.0"
   },
   {
    "id": "philadelphus_coronarius",
@@ -5741,7 +6023,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=philadelphus_coronarius&season=spring&src=github",
-   "thumbnail": "thumbs/philadelphus_coronarius.png"
+   "thumbnail": "thumbs/philadelphus_coronarius.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Philadelphus coronarius by PlantMorph (https://plantmorph.com/plantes/philadelphus-coronarius), CC BY 4.0"
   },
   {
    "id": "phlomis_russeliana",
@@ -5783,7 +6067,9 @@
    ],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=phlomis_russeliana&season=spring&src=github",
-   "thumbnail": "thumbs/phlomis_russeliana.png"
+   "thumbnail": "thumbs/phlomis_russeliana.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Phlomis russeliana by PlantMorph (https://plantmorph.com/plantes/phlomis-russeliana), CC BY 4.0"
   },
   {
    "id": "photinia_red_robin",
@@ -5820,7 +6106,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=photinia_red_robin&season=spring&src=github",
-   "thumbnail": "thumbs/photinia_red_robin.png"
+   "thumbnail": "thumbs/photinia_red_robin.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Photinia × fraseri 'Red Robin' by PlantMorph (https://plantmorph.com/plantes/photinia-red-robin), CC BY 4.0"
   },
   {
    "id": "physostegia_virginiana",
@@ -5860,7 +6148,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=physostegia_virginiana&season=spring&src=github",
-   "thumbnail": "thumbs/physostegia_virginiana.png"
+   "thumbnail": "thumbs/physostegia_virginiana.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Physostegia virginiana by PlantMorph (https://plantmorph.com/plantes/physostegia-virginiana), CC BY 4.0"
   },
   {
    "id": "pistacia_lentiscus",
@@ -5901,7 +6191,9 @@
    ],
    "season": "autumn",
    "page": "https://plantmorph.com/studio?species=pistacia_lentiscus&season=autumn&src=github",
-   "thumbnail": "thumbs/pistacia_lentiscus.png"
+   "thumbnail": "thumbs/pistacia_lentiscus.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Pistacia lentiscus by PlantMorph (https://plantmorph.com/plantes/pistacia-lentiscus), CC BY 4.0"
   },
   {
    "id": "plantago_lanceolata",
@@ -5942,7 +6234,9 @@
    "packs": [],
    "season": "summer",
    "page": "https://plantmorph.com/studio?species=plantago_lanceolata&season=summer&src=github",
-   "thumbnail": "thumbs/plantago_lanceolata.png"
+   "thumbnail": "thumbs/plantago_lanceolata.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Plantago lanceolata by PlantMorph (https://plantmorph.com/plantes/plantago-lanceolata), CC BY 4.0"
   },
   {
    "id": "platycodon_grandiflorus",
@@ -5982,7 +6276,9 @@
    "packs": [],
    "season": "summer",
    "page": "https://plantmorph.com/studio?species=platycodon_grandiflorus&season=summer&src=github",
-   "thumbnail": "thumbs/platycodon_grandiflorus.png"
+   "thumbnail": "thumbs/platycodon_grandiflorus.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Platycodon grandiflorus by PlantMorph (https://plantmorph.com/plantes/platycodon-grandiflorus), CC BY 4.0"
   },
   {
    "id": "polygonatum_multiflorum",
@@ -6023,7 +6319,9 @@
    ],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=polygonatum_multiflorum&season=spring&src=github",
-   "thumbnail": "thumbs/polygonatum_multiflorum.png"
+   "thumbnail": "thumbs/polygonatum_multiflorum.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Polygonatum multiflorum by PlantMorph (https://plantmorph.com/plantes/polygonatum-multiflorum), CC BY 4.0"
   },
   {
    "id": "polystichum_setiferum",
@@ -6058,7 +6356,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=polystichum_setiferum&season=spring&src=github",
-   "thumbnail": "thumbs/polystichum_setiferum.png"
+   "thumbnail": "thumbs/polystichum_setiferum.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Polystichum setiferum by PlantMorph (https://plantmorph.com/plantes/polystichum-setiferum), CC BY 4.0"
   },
   {
    "id": "primula_meadia",
@@ -6101,7 +6401,9 @@
    ],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=primula_meadia&season=spring&src=github",
-   "thumbnail": "thumbs/primula_meadia.png"
+   "thumbnail": "thumbs/primula_meadia.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Primula meadia by PlantMorph (https://plantmorph.com/plantes/primula-meadia), CC BY 4.0"
   },
   {
    "id": "prunus_laurocerasus",
@@ -6139,7 +6441,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=prunus_laurocerasus&season=spring&src=github",
-   "thumbnail": "thumbs/prunus_laurocerasus.png"
+   "thumbnail": "thumbs/prunus_laurocerasus.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Prunus laurocerasus by PlantMorph (https://plantmorph.com/plantes/prunus-laurocerasus), CC BY 4.0"
   },
   {
    "id": "pulmonaria_officinalis",
@@ -6180,7 +6484,9 @@
    ],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=pulmonaria_officinalis&season=spring&src=github",
-   "thumbnail": "thumbs/pulmonaria_officinalis.png"
+   "thumbnail": "thumbs/pulmonaria_officinalis.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Pulmonaria officinalis by PlantMorph (https://plantmorph.com/plantes/pulmonaria-officinalis), CC BY 4.0"
   },
   {
    "id": "pulsatilla_vulgaris",
@@ -6219,7 +6525,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=pulsatilla_vulgaris&season=spring&src=github",
-   "thumbnail": "thumbs/pulsatilla_vulgaris.png"
+   "thumbnail": "thumbs/pulsatilla_vulgaris.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Pulsatilla vulgaris by PlantMorph (https://plantmorph.com/plantes/pulsatilla-vulgaris), CC BY 4.0"
   },
   {
    "id": "pyrus_calleryana_chanticleer",
@@ -6257,7 +6565,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=pyrus_calleryana_chanticleer&season=spring&src=github",
-   "thumbnail": "thumbs/pyrus_calleryana_chanticleer.png"
+   "thumbnail": "thumbs/pyrus_calleryana_chanticleer.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Pyrus calleryana ‘Chanticleer’ by PlantMorph (https://plantmorph.com/plantes/pyrus-calleryana-chanticleer), CC BY 4.0"
   },
   {
    "id": "quercus_ilex",
@@ -6297,7 +6607,9 @@
    ],
    "season": "summer",
    "page": "https://plantmorph.com/studio?species=quercus_ilex&season=summer&src=github",
-   "thumbnail": "thumbs/quercus_ilex.png"
+   "thumbnail": "thumbs/quercus_ilex.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Quercus ilex by PlantMorph (https://plantmorph.com/plantes/quercus-ilex), CC BY 4.0"
   },
   {
    "id": "quercus_robur",
@@ -6337,7 +6649,9 @@
    ],
    "season": "summer",
    "page": "https://plantmorph.com/studio?species=quercus_robur&season=summer&src=github",
-   "thumbnail": "thumbs/quercus_robur.png"
+   "thumbnail": "thumbs/quercus_robur.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Quercus robur by PlantMorph (https://plantmorph.com/plantes/quercus-robur), CC BY 4.0"
   },
   {
    "id": "ranunculus_acris",
@@ -6376,7 +6690,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=ranunculus_acris&season=spring&src=github",
-   "thumbnail": "thumbs/ranunculus_acris.png"
+   "thumbnail": "thumbs/ranunculus_acris.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Ranunculus acris by PlantMorph (https://plantmorph.com/plantes/ranunculus-acris), CC BY 4.0"
   },
   {
    "id": "rhamnus_alaternus",
@@ -6417,7 +6733,9 @@
    ],
    "season": "summer",
    "page": "https://plantmorph.com/studio?species=rhamnus_alaternus&season=summer&src=github",
-   "thumbnail": "thumbs/rhamnus_alaternus.png"
+   "thumbnail": "thumbs/rhamnus_alaternus.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Rhamnus alaternus by PlantMorph (https://plantmorph.com/plantes/rhamnus-alaternus), CC BY 4.0"
   },
   {
    "id": "rodgersia_aesculifolia",
@@ -6459,7 +6777,9 @@
    ],
    "season": "summer",
    "page": "https://plantmorph.com/studio?species=rodgersia_aesculifolia&season=summer&src=github",
-   "thumbnail": "thumbs/rodgersia_aesculifolia.png"
+   "thumbnail": "thumbs/rodgersia_aesculifolia.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Rodgersia aesculifolia by PlantMorph (https://plantmorph.com/plantes/rodgersia-aesculifolia), CC BY 4.0"
   },
   {
    "id": "rudbeckia_fulgida",
@@ -6499,7 +6819,9 @@
    ],
    "season": "summer",
    "page": "https://plantmorph.com/studio?species=rudbeckia_fulgida&season=summer&src=github",
-   "thumbnail": "thumbs/rudbeckia_fulgida.png"
+   "thumbnail": "thumbs/rudbeckia_fulgida.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Rudbeckia fulgida by PlantMorph (https://plantmorph.com/plantes/rudbeckia-fulgida), CC BY 4.0"
   },
   {
    "id": "rumex_acetosa",
@@ -6537,7 +6859,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=rumex_acetosa&season=spring&src=github",
-   "thumbnail": "thumbs/rumex_acetosa.png"
+   "thumbnail": "thumbs/rumex_acetosa.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Rumex acetosa by PlantMorph (https://plantmorph.com/plantes/rumex-acetosa), CC BY 4.0"
   },
   {
    "id": "salvia_pratensis",
@@ -6576,7 +6900,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=salvia_pratensis&season=spring&src=github",
-   "thumbnail": "thumbs/salvia_pratensis.png"
+   "thumbnail": "thumbs/salvia_pratensis.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Salvia pratensis by PlantMorph (https://plantmorph.com/plantes/salvia-pratensis), CC BY 4.0"
   },
   {
    "id": "sambucus_nigra",
@@ -6614,7 +6940,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=sambucus_nigra&season=spring&src=github",
-   "thumbnail": "thumbs/sambucus_nigra.png"
+   "thumbnail": "thumbs/sambucus_nigra.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Sambucus nigra by PlantMorph (https://plantmorph.com/plantes/sambucus-nigra), CC BY 4.0"
   },
   {
    "id": "sanguisorba_officinalis",
@@ -6656,7 +6984,9 @@
    ],
    "season": "summer",
    "page": "https://plantmorph.com/studio?species=sanguisorba_officinalis&season=summer&src=github",
-   "thumbnail": "thumbs/sanguisorba_officinalis.png"
+   "thumbnail": "thumbs/sanguisorba_officinalis.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Sanguisorba officinalis by PlantMorph (https://plantmorph.com/plantes/sanguisorba-officinalis), CC BY 4.0"
   },
   {
    "id": "santolina_chamaecyparissus",
@@ -6695,7 +7025,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=santolina_chamaecyparissus&season=spring&src=github",
-   "thumbnail": "thumbs/santolina_chamaecyparissus.png"
+   "thumbnail": "thumbs/santolina_chamaecyparissus.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Santolina chamaecyparissus by PlantMorph (https://plantmorph.com/plantes/santolina-chamaecyparissus), CC BY 4.0"
   },
   {
    "id": "saponaria_officinalis",
@@ -6736,7 +7068,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=saponaria_officinalis&season=spring&src=github",
-   "thumbnail": "thumbs/saponaria_officinalis.png"
+   "thumbnail": "thumbs/saponaria_officinalis.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Saponaria officinalis by PlantMorph (https://plantmorph.com/plantes/saponaria-officinalis), CC BY 4.0"
   },
   {
    "id": "sassafras_albidum",
@@ -6774,7 +7108,9 @@
    "packs": [],
    "season": "autumn",
    "page": "https://plantmorph.com/studio?species=sassafras_albidum&season=autumn&src=github",
-   "thumbnail": "thumbs/sassafras_albidum.png"
+   "thumbnail": "thumbs/sassafras_albidum.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Sassafras albidum by PlantMorph (https://plantmorph.com/plantes/sassafras-albidum), CC BY 4.0"
   },
   {
    "id": "scabiosa_columbaria",
@@ -6814,7 +7150,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=scabiosa_columbaria&season=spring&src=github",
-   "thumbnail": "thumbs/scabiosa_columbaria.png"
+   "thumbnail": "thumbs/scabiosa_columbaria.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Scabiosa columbaria by PlantMorph (https://plantmorph.com/plantes/scabiosa-columbaria), CC BY 4.0"
   },
   {
    "id": "schizachyrium_scoparium",
@@ -6855,7 +7193,9 @@
    ],
    "season": "summer",
    "page": "https://plantmorph.com/studio?species=schizachyrium_scoparium&season=summer&src=github",
-   "thumbnail": "thumbs/schizachyrium_scoparium.png"
+   "thumbnail": "thumbs/schizachyrium_scoparium.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Schizachyrium scoparium by PlantMorph (https://plantmorph.com/plantes/schizachyrium-scoparium), CC BY 4.0"
   },
   {
    "id": "sciadopitys_verticillata",
@@ -6890,7 +7230,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=sciadopitys_verticillata&season=spring&src=github",
-   "thumbnail": "thumbs/sciadopitys_verticillata.png"
+   "thumbnail": "thumbs/sciadopitys_verticillata.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Sciadopitys verticillata by PlantMorph (https://plantmorph.com/plantes/sciadopitys-verticillata), CC BY 4.0"
   },
   {
    "id": "sesleria_autumnalis",
@@ -6933,7 +7275,9 @@
    ],
    "season": "summer",
    "page": "https://plantmorph.com/studio?species=sesleria_autumnalis&season=summer&src=github",
-   "thumbnail": "thumbs/sesleria_autumnalis.png"
+   "thumbnail": "thumbs/sesleria_autumnalis.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Sesleria autumnalis by PlantMorph (https://plantmorph.com/plantes/sesleria-autumnalis), CC BY 4.0"
   },
   {
    "id": "sorbaria_sorbifolia",
@@ -6973,7 +7317,9 @@
    "packs": [],
    "season": "summer",
    "page": "https://plantmorph.com/studio?species=sorbaria_sorbifolia&season=summer&src=github",
-   "thumbnail": "thumbs/sorbaria_sorbifolia.png"
+   "thumbnail": "thumbs/sorbaria_sorbifolia.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Sorbaria sorbifolia by PlantMorph (https://plantmorph.com/plantes/sorbaria-sorbifolia), CC BY 4.0"
   },
   {
    "id": "sorbus_aucuparia",
@@ -7013,7 +7359,9 @@
    ],
    "season": "autumn",
    "page": "https://plantmorph.com/studio?species=sorbus_aucuparia&season=autumn&src=github",
-   "thumbnail": "thumbs/sorbus_aucuparia.png"
+   "thumbnail": "thumbs/sorbus_aucuparia.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Sorbus aucuparia by PlantMorph (https://plantmorph.com/plantes/sorbus-aucuparia), CC BY 4.0"
   },
   {
    "id": "spartium_junceum",
@@ -7056,7 +7404,9 @@
    ],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=spartium_junceum&season=spring&src=github",
-   "thumbnail": "thumbs/spartium_junceum.png"
+   "thumbnail": "thumbs/spartium_junceum.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Spartium junceum by PlantMorph (https://plantmorph.com/plantes/spartium-junceum), CC BY 4.0"
   },
   {
    "id": "sporobolus_heterolepis",
@@ -7097,7 +7447,9 @@
    ],
    "season": "summer",
    "page": "https://plantmorph.com/studio?species=sporobolus_heterolepis&season=summer&src=github",
-   "thumbnail": "thumbs/sporobolus_heterolepis.png"
+   "thumbnail": "thumbs/sporobolus_heterolepis.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Sporobolus heterolepis by PlantMorph (https://plantmorph.com/plantes/sporobolus-heterolepis), CC BY 4.0"
   },
   {
    "id": "stachys_byzantina",
@@ -7136,7 +7488,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=stachys_byzantina&season=spring&src=github",
-   "thumbnail": "thumbs/stachys_byzantina.png"
+   "thumbnail": "thumbs/stachys_byzantina.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Stachys byzantina by PlantMorph (https://plantmorph.com/plantes/stachys-byzantina), CC BY 4.0"
   },
   {
    "id": "stipa_gigantea",
@@ -7178,7 +7532,9 @@
    ],
    "season": "summer",
    "page": "https://plantmorph.com/studio?species=stipa_gigantea&season=summer&src=github",
-   "thumbnail": "thumbs/stipa_gigantea.png"
+   "thumbnail": "thumbs/stipa_gigantea.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Stipa gigantea by PlantMorph (https://plantmorph.com/plantes/stipa-gigantea), CC BY 4.0"
   },
   {
    "id": "styrax_japonicus",
@@ -7216,7 +7572,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=styrax_japonicus&season=spring&src=github",
-   "thumbnail": "thumbs/styrax_japonicus.png"
+   "thumbnail": "thumbs/styrax_japonicus.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Styrax japonicus by PlantMorph (https://plantmorph.com/plantes/styrax-japonicus), CC BY 4.0"
   },
   {
    "id": "taxodium_distichum",
@@ -7254,7 +7612,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=taxodium_distichum&season=spring&src=github",
-   "thumbnail": "thumbs/taxodium_distichum.png"
+   "thumbnail": "thumbs/taxodium_distichum.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Taxodium distichum by PlantMorph (https://plantmorph.com/plantes/taxodium-distichum), CC BY 4.0"
   },
   {
    "id": "telekia_speciosa",
@@ -7296,7 +7656,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=telekia_speciosa&season=spring&src=github",
-   "thumbnail": "thumbs/telekia_speciosa.png"
+   "thumbnail": "thumbs/telekia_speciosa.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Telekia speciosa by PlantMorph (https://plantmorph.com/plantes/telekia-speciosa), CC BY 4.0"
   },
   {
    "id": "teucrium_fruticans",
@@ -7340,7 +7702,9 @@
    ],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=teucrium_fruticans&season=spring&src=github",
-   "thumbnail": "thumbs/teucrium_fruticans.png"
+   "thumbnail": "thumbs/teucrium_fruticans.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Teucrium fruticans by PlantMorph (https://plantmorph.com/plantes/teucrium-fruticans), CC BY 4.0"
   },
   {
    "id": "thalictrum_aquilegiifolium",
@@ -7379,7 +7743,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=thalictrum_aquilegiifolium&season=spring&src=github",
-   "thumbnail": "thumbs/thalictrum_aquilegiifolium.png"
+   "thumbnail": "thumbs/thalictrum_aquilegiifolium.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Thalictrum aquilegiifolium by PlantMorph (https://plantmorph.com/plantes/thalictrum-aquilegiifolium), CC BY 4.0"
   },
   {
    "id": "tiarella_cordifolia",
@@ -7420,7 +7786,9 @@
    ],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=tiarella_cordifolia&season=spring&src=github",
-   "thumbnail": "thumbs/tiarella_cordifolia.png"
+   "thumbnail": "thumbs/tiarella_cordifolia.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Tiarella cordifolia by PlantMorph (https://plantmorph.com/plantes/tiarella-cordifolia), CC BY 4.0"
   },
   {
    "id": "tilia_cordata",
@@ -7458,7 +7826,9 @@
    "packs": [],
    "season": "summer",
    "page": "https://plantmorph.com/studio?species=tilia_cordata&season=summer&src=github",
-   "thumbnail": "thumbs/tilia_cordata.png"
+   "thumbnail": "thumbs/tilia_cordata.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Tilia cordata by PlantMorph (https://plantmorph.com/plantes/tilia-cordata), CC BY 4.0"
   },
   {
    "id": "tricyrtis_hirta",
@@ -7499,7 +7869,9 @@
    ],
    "season": "autumn",
    "page": "https://plantmorph.com/studio?species=tricyrtis_hirta&season=autumn&src=github",
-   "thumbnail": "thumbs/tricyrtis_hirta.png"
+   "thumbnail": "thumbs/tricyrtis_hirta.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Tricyrtis hirta by PlantMorph (https://plantmorph.com/plantes/tricyrtis-hirta), CC BY 4.0"
   },
   {
    "id": "trifolium_pratense",
@@ -7540,7 +7912,9 @@
    "packs": [],
    "season": "summer",
    "page": "https://plantmorph.com/studio?species=trifolium_pratense&season=summer&src=github",
-   "thumbnail": "thumbs/trifolium_pratense.png"
+   "thumbnail": "thumbs/trifolium_pratense.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Trifolium pratense by PlantMorph (https://plantmorph.com/plantes/trifolium-pratense), CC BY 4.0"
   },
   {
    "id": "trollius_europaeus",
@@ -7579,7 +7953,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=trollius_europaeus&season=spring&src=github",
-   "thumbnail": "thumbs/trollius_europaeus.png"
+   "thumbnail": "thumbs/trollius_europaeus.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Trollius europaeus by PlantMorph (https://plantmorph.com/plantes/trollius-europaeus), CC BY 4.0"
   },
   {
    "id": "tulipa_gesneriana",
@@ -7619,7 +7995,9 @@
    ],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=tulipa_gesneriana&season=spring&src=github",
-   "thumbnail": "thumbs/tulipa_gesneriana.png"
+   "thumbnail": "thumbs/tulipa_gesneriana.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Tulipa gesneriana by PlantMorph (https://plantmorph.com/plantes/tulipa-gesneriana), CC BY 4.0"
   },
   {
    "id": "valeriana_officinalis",
@@ -7658,7 +8036,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=valeriana_officinalis&season=spring&src=github",
-   "thumbnail": "thumbs/valeriana_officinalis.png"
+   "thumbnail": "thumbs/valeriana_officinalis.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Valeriana officinalis by PlantMorph (https://plantmorph.com/plantes/valeriana-officinalis), CC BY 4.0"
   },
   {
    "id": "verbena_bonariensis",
@@ -7701,7 +8081,9 @@
    ],
    "season": "summer",
    "page": "https://plantmorph.com/studio?species=verbena_bonariensis&season=summer&src=github",
-   "thumbnail": "thumbs/verbena_bonariensis.png"
+   "thumbnail": "thumbs/verbena_bonariensis.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Verbena bonariensis by PlantMorph (https://plantmorph.com/plantes/verbena-bonariensis), CC BY 4.0"
   },
   {
    "id": "veronicastrum_virginicum",
@@ -7742,7 +8124,9 @@
    ],
    "season": "summer",
    "page": "https://plantmorph.com/studio?species=veronicastrum_virginicum&season=summer&src=github",
-   "thumbnail": "thumbs/veronicastrum_virginicum.png"
+   "thumbnail": "thumbs/veronicastrum_virginicum.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Veronicastrum virginicum by PlantMorph (https://plantmorph.com/plantes/veronicastrum-virginicum), CC BY 4.0"
   },
   {
    "id": "viburnum_opulus",
@@ -7782,7 +8166,9 @@
    ],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=viburnum_opulus&season=spring&src=github",
-   "thumbnail": "thumbs/viburnum_opulus.png"
+   "thumbnail": "thumbs/viburnum_opulus.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Viburnum opulus by PlantMorph (https://plantmorph.com/plantes/viburnum-opulus), CC BY 4.0"
   },
   {
    "id": "vitex_agnus_castus",
@@ -7824,7 +8210,9 @@
    ],
    "season": "summer",
    "page": "https://plantmorph.com/studio?species=vitex_agnus_castus&season=summer&src=github",
-   "thumbnail": "thumbs/vitex_agnus_castus.png"
+   "thumbnail": "thumbs/vitex_agnus_castus.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Vitex agnus-castus by PlantMorph (https://plantmorph.com/plantes/vitex-agnus-castus), CC BY 4.0"
   },
   {
    "id": "waldsteinia_ternata",
@@ -7863,7 +8251,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=waldsteinia_ternata&season=spring&src=github",
-   "thumbnail": "thumbs/waldsteinia_ternata.png"
+   "thumbnail": "thumbs/waldsteinia_ternata.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Waldsteinia ternata by PlantMorph (https://plantmorph.com/plantes/waldsteinia-ternata), CC BY 4.0"
   },
   {
    "id": "weigela_florida",
@@ -7901,7 +8291,9 @@
    "packs": [],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=weigela_florida&season=spring&src=github",
-   "thumbnail": "thumbs/weigela_florida.png"
+   "thumbnail": "thumbs/weigela_florida.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Weigela florida by PlantMorph (https://plantmorph.com/plantes/weigela-florida), CC BY 4.0"
   },
   {
    "id": "westringia_fruticosa",
@@ -7947,7 +8339,9 @@
    ],
    "season": "spring",
    "page": "https://plantmorph.com/studio?species=westringia_fruticosa&season=spring&src=github",
-   "thumbnail": "thumbs/westringia_fruticosa.png"
+   "thumbnail": "thumbs/westringia_fruticosa.png",
+   "licence": "CC-BY-4.0 OR LicenseRef-PlantMorph",
+   "credit": "Westringia fruticosa by PlantMorph (https://plantmorph.com/plantes/westringia-fruticosa), CC BY 4.0"
   }
  ]
 }
