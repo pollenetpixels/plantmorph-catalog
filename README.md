@@ -23,16 +23,16 @@ Each plant is generated from its own botanical sheet: habit, leaves, flowers, fr
 
 ## Get a plant
 
-Open its page from the tables below and press **Download**: the Éco GLB comes with no account. Then load it as it is:
+Every plant’s free Éco GLB has a fixed URL, `model_url` in [`catalog.json`](catalog.json): `https://plantmorph.com/modeles/<id-with-hyphens>-eco.glb`. No account, no key, CORS open. Download it, or load it straight from the URL:
 
 ```js
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 
-const gltf = await new GLTFLoader().loadAsync('acer_palmatum.glb'); // the file you downloaded
+const gltf = await new GLTFLoader().loadAsync('https://plantmorph.com/modeles/acer-palmatum-eco.glb');
 scene.add(gltf.scene); // already in metres, standing on y = 0: do not scale it
 ```
 
-GLB opens in Blender, SketchUp, Twinmotion, Enscape, Unreal, Unity, Godot and three.js.
+In **SketchUp**: File › Import, pick the `.glb`. It also opens in Blender, Twinmotion, Enscape, Unreal, Unity, Godot and three.js. Fetch a plant when you use it rather than the whole catalogue at once.
 
 ## Browse by type
 
@@ -61,7 +61,7 @@ Missing a species? Open an issue with its botanical name; no similar plant is ev
 
 ## What is in this repository
 
-An index: names, sizes, links and small thumbnails. **There are no 3D files here**: they stay on plantmorph.com, so a link always gets the current version of a plant. The index is generated from the live catalogue (last update 2026-12-12).
+An index: names, sizes, links and small thumbnails. **There are no 3D files here**: they stay on plantmorph.com, so a link always gets the current version of a plant. The index is generated from the live catalogue (last update 2026-12-13).
 
 ## Licence
 
