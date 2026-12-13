@@ -23,6 +23,15 @@ Each plant is generated from its own botanical sheet: habit, leaves, flowers, fr
 
 ## Get a plant
 
+From a terminal, no install:
+
+```sh
+npx plantmorph search --type shrubs --flowering june
+npx plantmorph add acer-palmatum   # saves models/acer-palmatum-eco.glb, prints its real size and credit line
+```
+
+[plantmorph on npm](https://www.npmjs.com/package/plantmorph) · [source](https://github.com/pollenetpixels/plantmorph-cli). Or straight from the URL:
+
 Every plant’s free Éco GLB has a fixed URL, `model_url` in [`catalog.json`](catalog.json): `https://plantmorph.com/modeles/<id-with-hyphens>-eco.glb`. No account, no key, CORS open. Download it, or load it straight from the URL:
 
 ```js
