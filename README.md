@@ -1,6 +1,6 @@
 # PlantMorph: free 3D plants at real scale
 
-**194 real plant species for landscape design**, modelled in 3D at their real size, with their botanical names. The Éco model of every plant is free, no account, under **CC BY 4.0**: use it, change it, share it, sell it, with a credit.
+**570 real plant species for landscape design**, modelled in 3D at their real size, with their botanical names. The Éco model of every plant is free, no account, under **CC BY 4.0**: use it, change it, share it, sell it, with a credit.
 
 [Browse on plantmorph.com](https://plantmorph.com/bibliotheque?src=github) · [By type](#browse-by-type) · [Packs](species/packs.md) · [catalog.json](catalog.json) · [Français](README.fr.md)
 
@@ -51,20 +51,20 @@ In **SketchUp**: File › Import, pick the `.glb`. It also opens in Blender, Twi
 
 | Type | Species |
 |---|--:|
-| [Trees](species/trees.md) | 28 |
-| [Shrubs](species/shrubs.md) | 51 |
-| [Perennials](species/perennials.md) | 89 |
-| [Grasses](species/grasses.md) | 21 |
+| [Trees](species/trees.md) | 124 |
+| [Shrubs](species/shrubs.md) | 124 |
+| [Perennials](species/perennials.md) | 261 |
+| [Grasses](species/grasses.md) | 39 |
 | [Groundcovers](species/groundcovers.md) | 4 |
-| [Climbers](species/climbers.md) | 1 |
+| [Climbers](species/climbers.md) | 18 |
 
 Plant selections by project type (town garden, four-season border, country hedge…): [packs](species/packs.md).
 
 ## Botanical status
 
-Every entry says how far it has been checked: **Documented** (sources, photos and render comparisons), **Partly researched**, or **From model knowledge, not botanically validated** (114 of 194 today). Spotted something wrong about a species? Open an issue: it goes straight to the workshop.
+Every entry says how far it has been checked: **Documented** (sources, photos and render comparisons), **Partly researched**, or **From model knowledge, not botanically validated** (489 of 570 today). Spotted something wrong about a species? Open an issue: it goes straight to the workshop.
 
-Exposure, soil and hardiness are not recorded yet: check them for your site.
+Hardiness is not recorded. Exposure and soil are given for part of the species (`habitat`): the wild habitat of the species in Europe, after Ellenberg-type indicator values (Tichý et al. 2023, CC BY 4.0), i.e. what it tolerates, not a garden requirement. Check them for your site.
 
 ## For tools and agents
 
@@ -74,7 +74,7 @@ Missing a species? Open an issue with its botanical name; no similar plant is ev
 
 ## What is in this repository
 
-An index: names, sizes, links and small thumbnails. **There are no 3D files here**: they stay on plantmorph.com, so a link always gets the current version of a plant. The index is generated from the live catalogue (last update 2026-12-13).
+An index: names, sizes, links and small thumbnails. **There are no 3D files here**: they stay on plantmorph.com, so a link always gets the current version of a plant. The index is generated from the live catalogue (last update 2026-12-23).
 
 ## Licence
 
