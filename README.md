@@ -1,13 +1,13 @@
 # PlantMorph: free 3D plants at real scale
 
-**570 real plant species for landscape design**, modelled in 3D at their real size, with their botanical names. The Éco model of every plant is free, no account, under **CC BY 4.0**: use it, change it, share it, sell it, with a credit.
+**896 real plant species for landscape design**, modelled in 3D at their real size, with their botanical names. The Éco model of every plant is free, no account, under **CC BY 4.0**: use it, change it, share it, sell it, with a credit.
 
 [Browse on plantmorph.com](https://plantmorph.com/bibliotheque?src=github) · [By type](#browse-by-type) · [Packs](species/packs.md) · [catalog.json](catalog.json) · [Français](README.fr.md)
 
 <table><tr>
 <td align="center" width="16%"><a href="https://plantmorph.com/studio?species=acer_palmatum&season=autumn&src=github"><img src="thumbs/acer_palmatum.png" width="128" alt="Acer palmatum, free 3D plant"><br><sub><i>Acer palmatum</i></sub></a></td>
 <td align="center" width="16%"><a href="https://plantmorph.com/studio?species=aronia_melanocarpa&season=spring&src=github"><img src="thumbs/aronia_melanocarpa.png" width="128" alt="Aronia melanocarpa, free 3D plant"><br><sub><i>Aronia melanocarpa</i></sub></a></td>
-<td align="center" width="16%"><a href="https://plantmorph.com/studio?species=athyrium_filix_femina&season=spring&src=github"><img src="thumbs/athyrium_filix_femina.png" width="128" alt="Athyrium filix-femina, free 3D plant"><br><sub><i>Athyrium filix-femina</i></sub></a></td>
+<td align="center" width="16%"><a href="https://plantmorph.com/studio?species=athyrium_filix_femina&season=summer&src=github"><img src="thumbs/athyrium_filix_femina.png" width="128" alt="Athyrium filix-femina, free 3D plant"><br><sub><i>Athyrium filix-femina</i></sub></a></td>
 <td align="center" width="16%"><a href="https://plantmorph.com/studio?species=bouteloua_gracilis&season=summer&src=github"><img src="thumbs/bouteloua_gracilis.png" width="128" alt="Bouteloua gracilis, free 3D plant"><br><sub><i>Bouteloua gracilis</i></sub></a></td>
 <td align="center" width="16%"><a href="https://plantmorph.com/studio?species=calamagrostis_acutiflora&season=summer&src=github"><img src="thumbs/calamagrostis_acutiflora.png" width="128" alt="Calamagrostis × acutiflora, free 3D plant"><br><sub><i>Calamagrostis × acutiflora</i></sub></a></td>
 <td align="center" width="16%"><a href="https://plantmorph.com/studio?species=calamagrostis_brachytricha&season=summer&src=github"><img src="thumbs/calamagrostis_brachytricha.png" width="128" alt="Calamagrostis brachytricha, free 3D plant"><br><sub><i>Calamagrostis brachytricha</i></sub></a></td>
@@ -36,7 +36,7 @@ From your assistant (Claude, ChatGPT, Codex, Gemini, Cursor, VS Code): the publi
 
 Or straight from the URL:
 
-Every plant’s free Éco GLB has a fixed URL, `model_url` in [`catalog.json`](catalog.json): `https://plantmorph.com/modeles/<id-with-hyphens>-eco.glb`. No account, no key, CORS open. Download it, or load it straight from the URL:
+Every plant’s free Éco GLB has a fixed URL, `model_url` in [`catalog.json`](catalog.json): `https://plantmorph.com/modeles/<id-with-hyphens>-eco.glb`. No account, no key, CORS open. Download it, or load it straight from the URL in your own site or app:
 
 ```js
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
@@ -45,24 +45,26 @@ const gltf = await new GLTFLoader().loadAsync('https://plantmorph.com/modeles/ac
 scene.add(gltf.scene); // already in metres, standing on y = 0: do not scale it
 ```
 
+To show someone a garden, a bed or a planting plan, make it on [plantmorph.com](https://plantmorph.com/project-composition-lab) or with the MCP server, and share its link: it opens in 3D with its ground, light and seasons, ready to be edited. A scene built from these files in a chat has none of that.
+
 In **SketchUp**: File › Import, pick the `.glb`. It also opens in Blender, Twinmotion, Enscape, Unreal, Unity, Godot and three.js. Fetch a plant when you use it rather than the whole catalogue at once.
 
 ## Browse by type
 
 | Type | Species |
 |---|--:|
-| [Trees](species/trees.md) | 124 |
-| [Shrubs](species/shrubs.md) | 124 |
-| [Perennials](species/perennials.md) | 261 |
-| [Grasses](species/grasses.md) | 39 |
+| [Trees](species/trees.md) | 217 |
+| [Shrubs](species/shrubs.md) | 201 |
+| [Perennials](species/perennials.md) | 374 |
+| [Grasses](species/grasses.md) | 67 |
 | [Groundcovers](species/groundcovers.md) | 4 |
-| [Climbers](species/climbers.md) | 18 |
+| [Climbers](species/climbers.md) | 33 |
 
 Plant selections by project type (town garden, four-season border, country hedge…): [packs](species/packs.md).
 
 ## Botanical status
 
-Every entry says how far it has been checked: **Documented** (sources, photos and render comparisons), **Partly researched**, or **From model knowledge, not botanically validated** (489 of 570 today). Spotted something wrong about a species? Open an issue: it goes straight to the workshop.
+Every entry says how far it has been checked: **Documented** (sources, photos and render comparisons), **Partly researched**, or **From model knowledge, not botanically validated** (815 of 896 today). Spotted something wrong about a species? Open an issue: it goes straight to the workshop.
 
 Hardiness is not recorded. Exposure and soil are given for part of the species (`habitat`): the wild habitat of the species in Europe, after Ellenberg-type indicator values (Tichý et al. 2023, CC BY 4.0), i.e. what it tolerates, not a garden requirement. Check them for your site.
 
@@ -74,7 +76,7 @@ Missing a species? Open an issue with its botanical name; no similar plant is ev
 
 ## What is in this repository
 
-An index: names, sizes, links and small thumbnails. **There are no 3D files here**: they stay on plantmorph.com, so a link always gets the current version of a plant. The index is generated from the live catalogue (last update 2026-12-23).
+An index: names, sizes, links and small thumbnails. **There are no 3D files here**: they stay on plantmorph.com, so a link always gets the current version of a plant. The index is generated from the live catalogue (last update 2026-12-25).
 
 ## Licence
 
