@@ -83,7 +83,7 @@ An index: names, sizes, links and small thumbnails. **There are no 3D files here
 The models are under one licence, the **PlantMorph licence**. The **free Éco model** of each plant is yours to use and modify in any number of projects, personal or commercial, and to hand over inside a project.
 
 - **The files themselves stay on plantmorph.com**: they may not be sold, shared or re-hosted, original or modified, alone or in a pack or library, nor collected in bulk. A tool whose users pick plants loads each file from its `model_url`, names itself in the `User-Agent` header and says the plants come from PlantMorph; a site or an app that shows a scene may host the models of that scene, without offering them for download. A site or tool mainly meant to offer 3D models for download, ours alone or among others, needs a written agreement.
-- **No commercial 3D model generator** may be built or trained with them. Studying the models, experimenting and research stay allowed.
+- **No 3D model generator** of any kind may be created or trained with them.
 - **Credit**: please credit PlantMorph when you publish. Every entry of `catalog.json` carries its ready-made `credit` line, for example: *Acer palmatum by PlantMorph (https://plantmorph.com/plantes/acer-palmatum)*.
 
 The same licence covers the Pro qualities, the generation parameters, renders and texts. Full terms, with the case of files obtained from 13 to 26 December 2026: https://plantmorph.com/conditions-beta.

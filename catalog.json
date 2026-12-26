@@ -5,7 +5,7 @@
   "eco": "PlantMorph licence: free for personal and commercial projects, modifications included",
   "eco_spdx": "LicenseRef-PlantMorph",
   "pro": "PlantMorph licence",
-  "forbidden": "Selling, sharing or re-hosting the files themselves, original or modified, alone or in a pack or library; collecting them in bulk; and building or training a commercial 3D model generator."
+  "forbidden": "Selling, sharing or re-hosting the files themselves, original or modified, alone or in a pack or library; collecting them in bulk; and using them to create or train a 3D model generator."
  },
  "generated": "2026-12-26",
  "count": 896,
