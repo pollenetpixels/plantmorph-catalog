@@ -1,6 +1,6 @@
 # PlantMorph : plantes 3D gratuites à l’échelle réelle
 
-**896 espèces réelles pour le paysage**, modélisées en 3D à leur taille réelle, avec leur nom botanique. Le modèle Éco de chaque plante est gratuit, en usage personnel et commercial, sans compte.
+**863 espèces réelles pour le paysage**, modélisées en 3D à leur taille réelle, avec leur nom botanique. Le modèle Éco de chaque plante est gratuit, en usage personnel et commercial, sans compte.
 
 [Voir sur plantmorph.com](https://plantmorph.com/bibliotheque?src=github) · [English](README.md) · [catalog.json](catalog.json)
 

@@ -1,6 +1,6 @@
 # PlantMorph: free 3D plants at real scale
 
-**896 real plant species for landscape design**, modelled in 3D at their real size, with their botanical names. The Éco model of every plant is free, no account, for your personal and commercial projects.
+**863 real plant species for landscape design**, modelled in 3D at their real size, with their botanical names. The Éco model of every plant is free, no account, for your personal and commercial projects.
 
 [Browse on plantmorph.com](https://plantmorph.com/bibliotheque?src=github) · [By type](#browse-by-type) · [Packs](species/packs.md) · [catalog.json](catalog.json) · [Français](README.fr.md)
 
@@ -51,7 +51,7 @@ In **SketchUp**: File › Import, pick the `.glb`. It also opens in Blender, Twi
 
 ## Browse by type
 
-| Type | Species |
+| Type | Plants |
 |---|--:|
 | [Trees](species/trees.md) | 217 |
 | [Shrubs](species/shrubs.md) | 201 |
@@ -64,7 +64,7 @@ Plant selections by project type (town garden, four-season border, country hedge
 
 ## Botanical status
 
-Every entry says how far it has been checked: **Documented** (sources, photos and render comparisons), **Partly researched**, or **From model knowledge, not botanically validated** (815 of 896 today). Spotted something wrong about a species? Open an issue: it goes straight to the workshop.
+Every entry says how far it has been checked: **Documented** (sources, photos and render comparisons), **Partly researched**, or **From model knowledge, not botanically validated** (815 of 896 entries today). Spotted something wrong about a species? Open an issue: it goes straight to the workshop.
 
 Hardiness is not recorded. Exposure and soil are given for part of the species (`habitat`): the wild habitat of the species in Europe, after Ellenberg-type indicator values (Tichý et al. 2023, CC BY 4.0), i.e. what it tolerates, not a garden requirement. Check them for your site.
 
@@ -76,7 +76,7 @@ Missing a species? Open an issue with its botanical name; no similar plant is ev
 
 ## What is in this repository
 
-An index: names, sizes, links and small thumbnails. **There are no 3D files here**: they stay on plantmorph.com, so a link always gets the current version of a plant. The index is generated from the live catalogue (last update 2026-12-26).
+An index: names, sizes, links and small thumbnails. **There are no 3D files here**: they stay on plantmorph.com, so a link always gets the current version of a plant. The index is generated from the live catalogue (last update 2026-12-31).
 
 ## Licence
 
